@@ -1,7 +1,5 @@
 # Security Policy
 
-Litonpay founder: Aldianokto
-
 ## Supported Versions
 
 See our website for versions of Bitcoin Core that are currently supported with
@@ -20,3 +18,5 @@ The following keys may be used to communicate sensitive information to developer
 | Niklas Gögge | 2CBB F208 E594 BF43 9B5F 276C 7465 CFFF 6793 242E |
 
 You can import a key by running the following command with that individual’s fingerprint: `gpg --keyserver hkps://keys.openpgp.org --recv-keys "<fingerprint>"` Ensure that you put quotes around fingerprints containing spaces.
+
+Created by Aldianokto.

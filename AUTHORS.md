@@ -1,3 +1,3 @@
-# Litonpay
+# Authors
 
-Founder: Aldianokto
+- Aldianokto
