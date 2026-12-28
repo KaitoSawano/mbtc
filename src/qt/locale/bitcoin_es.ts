@@ -96,14 +96,14 @@
         <translation>Hubo un error al intentar guardar la lista de direcciones a %1. Por favor, inténtelo de nuevo.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Estas son sus direcciones Bitcoin para la recepción de pagos. Use el botón 'Crear una nueva dirección para recepción' en la pestaña Recibir para crear nuevas direcciones.
+        <translation>Estas son sus direcciones Litonpay para la recepción de pagos. Use el botón 'Crear una nueva dirección para recepción' en la pestaña Recibir para crear nuevas direcciones.
 Firmar solo es posible con correos del tipo Legacy.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Estas son sus direcciones Bitcoin para enviar pagos. Compruebe siempre la cantidad y la dirección de recibo antes de enviar monedas.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Estas son sus direcciones Litonpay para enviar pagos. Compruebe siempre la cantidad y la dirección de recibo antes de enviar monedas.</translation>
     </message>
 </context>
 <context>
@@ -289,9 +289,9 @@ Firmar solo es posible con correos del tipo Legacy.</translation>
 <context>
     <name>BitcoinGUI</name>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
-        <translation><numerusform>%n active connection to Bitcoin network.</numerusform><numerusform>%n active connections to Bitcoin network.</numerusform><numerusform>%n active connections to Bitcoin network.</numerusform></translation>
+        <translation><numerusform>%n active connection to Litonpay network.</numerusform><numerusform>%n active connections to Litonpay network.</numerusform><numerusform>%n active connections to Litonpay network.</numerusform></translation>
     </message>
     <message>
         <source>&amp;About %1</source>
@@ -421,12 +421,12 @@ Firmar solo es posible con correos del tipo Legacy.</translation>
         <translation>Cargar PSBT desde &amp;portapapeles...</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Cargar una transacción de Bitcoin parcialmente firmada</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Cargar una transacción de Litonpay parcialmente firmada</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Cargar una transacción de Bitcoin parcialmente firmada desde el Portapapeles</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Cargar una transacción de Litonpay parcialmente firmada desde el Portapapeles</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -511,8 +511,8 @@ Firmar solo es posible con correos del tipo Legacy.</translation>
         <translation>&amp;Mostrar</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Enviar monedas a una dirección Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Enviar monedas a una dirección Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -840,8 +840,8 @@ El proceso de migración creará una copia de seguridad del monedero antes de mi
         <translation>&amp;URL de transacciones de terceros</translation>
     </message>
     <message>
-        <source>Automatically open the Bitcoin client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>Abrir automáticamente el puerto del cliente de Bitcoin en el enrutador. Esto solo funciona cuando el enrutador es compatible con NAT-PMP y está activo. El puerto externo podría ser aleatorio.</translation>
+        <source>Automatically open the Litonpay client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>Abrir automáticamente el puerto del cliente de Litonpay en el enrutador. Esto solo funciona cuando el enrutador es compatible con NAT-PMP y está activo. El puerto externo podría ser aleatorio.</translation>
     </message>
     <message>
         <source>Compiled without external signing support (required for external signing)</source>
@@ -849,8 +849,8 @@ El proceso de migración creará una copia de seguridad del monedero antes de mi
         <translation>Compilado sin compatibilidad con firma externa (se requiere para la firma externa)</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
-        <translation>Conéctese a la red de Bitcoin a través de un proxy SOCKS5 separado para los servicios Tor ocultos.</translation>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <translation>Conéctese a la red de Litonpay a través de un proxy SOCKS5 separado para los servicios Tor ocultos.</translation>
     </message>
     <message>
         <source>Continue</source>
@@ -1328,8 +1328,8 @@ Si recibes este error, debes solicitar al comerciante que te proporcione un URI 
         <translation>Direcciones locales</translation>
     </message>
     <message>
-        <source>Network addresses that your Bitcoin node is currently using to communicate with other nodes.</source>
-        <translation>Direcciones de red que tu nodo de Bitcoin usa actualmente para comunicarse con otros nodos.</translation>
+        <source>Network addresses that your Litonpay node is currently using to communicate with other nodes.</source>
+        <translation>Direcciones de red que tu nodo de Litonpay usa actualmente para comunicarse con otros nodos.</translation>
     </message>
     <message>
         <source>Never</source>
@@ -1670,9 +1670,9 @@ Para obtener más información sobre cómo usar esta consola, escribe %6.
         <translation>Transacción parcialmente firmada (binario)</translation>
     </message>
     <message>
-        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Bitcoin Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Litonpay Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-        <translation>Revisa la transacción. Puedes crear y enviar esta transacción o crear una transacción de Bitcoin parcialmente firmada (PSBT), que además puedes guardar o copiar y, luego, firmar; por ejemplo, con un monedero %1 sin conexión o un monedero de hardware compatible con PSBT.</translation>
+        <translation>Revisa la transacción. Puedes crear y enviar esta transacción o crear una transacción de Litonpay parcialmente firmada (PSBT), que además puedes guardar o copiar y, luego, firmar; por ejemplo, con un monedero %1 sin conexión o un monedero de hardware compatible con PSBT.</translation>
     </message>
     <message>
         <source>Save Transaction Data</source>

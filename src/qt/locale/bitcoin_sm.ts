@@ -92,13 +92,13 @@
         <translation>Sa i ai se mea sese i le taumafai e teu ai le lisi o 'address' i %1. Fa'amalie atu, taumafa'i mai fo'i.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>O nei o au tuatusi Bitcoin mo le talia o totogi. Fa'aaoga le fa'amau 'Fausia se tuatusi fou mo le talia' i le fa'amau talia e fa'atupu ai ni tuatusi fou. E mafai ona sainia na'o tuatusi o le ituaiga 'legacy'.</translation>
+        <translation>O nei o au tuatusi Litonpay mo le talia o totogi. Fa'aaoga le fa'amau 'Fausia se tuatusi fou mo le talia' i le fa'amau talia e fa'atupu ai ni tuatusi fou. E mafai ona sainia na'o tuatusi o le ituaiga 'legacy'.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>O nei o au tuatusi Bitcoin mo le auina atu o totogi. Ia e siaki pea le aofa'i ma le tuatusi e talia ai tupe a'o le'i lafoina atu tupe.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>O nei o au tuatusi Litonpay mo le auina atu o totogi. Ia e siaki pea le aofa'i ma le tuatusi e talia ai tupe a'o le'i lafoina atu tupe.</translation>
     </message>
 </context>
 <context>
@@ -288,7 +288,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>%1 tagata faʻatau</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /></translation>
     </message>
@@ -508,12 +508,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Loli PSBT mai le &amp;clipboard…</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Laʻu le Galuega Fa'amaonia Bitcoin i le vaega</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Laʻu le Galuega Fa'amaonia Litonpay i le vaega</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>La'uina le Galuega Bitcoin na'o le vaega o lo'o sainia mai le pepa kopi</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>La'uina le Galuega Litonpay na'o le vaega o lo'o sainia mai le pepa kopi</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -562,8 +562,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Tatala le Uati</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Tuuina se bitcoin: URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Tuuina se litonpay: URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -602,8 +602,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Taofi le talosaga</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Talosaga mo totogi (faʻatupuina ni QR code ma bitcoin: URIs)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Talosaga mo totogi (faʻatupuina ni QR code ma litonpay: URIs)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -625,8 +625,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Fa'&amp;aali</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Fa'amaimau fa'amaoniga i se tuatusi Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Fa'amaimau fa'amaoniga i se tuatusi Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -650,8 +650,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Fa'aalia fa'amaoniga e uiga i le Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Fa'aalia le %1 fe'au fesoasoani e maua ai se lisi ma avanoa o pologa laina fa'atonu Bitcoin</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Fa'aalia le %1 fe'au fesoasoani e maua ai se lisi ma avanoa o pologa laina fa'atonu Litonpay</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -666,8 +666,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Saini &amp; feʻau...</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Saini feʻau i au tuatusi Bitcoin e fa'amaonia ai o oe e ona</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Saini feʻau i au tuatusi Litonpay e fa'amaonia ai o oe e ona</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -690,8 +690,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>I le taimi nei</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Fa'amaonia manatu e fa'amaonia ai na'o le 'alelesi fa'amaonia i tuatusi Bitcoin fa'amaonia</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Fa'amaonia manatu e fa'amaonia ai na'o le 'alelesi fa'amaonia i tuatusi Litonpay fa'amaonia</translation>
     </message>
     <message>
         <source>Wallet Data</source>
@@ -1009,8 +1009,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>O le adiresi na ulufale mai "%1" o lo'o i le tusi adiresi ma le fa'amaoniga "%2".</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>O le "adresi" na tuʻufaʻatasia "%1" e le o se adresi Bitcoin talafeagai.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>O le "adresi" na tuʻufaʻatasia "%1" e le o se adresi Litonpay talafeagai.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>
@@ -1058,8 +1058,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
 <context>
     <name>Intro</name>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>O le %1 o le a tusia ma teuina se kopi o le Bitcoin block chain.</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>O le %1 o le a tusia ma teuina se kopi o le Litonpay block chain.</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1425,12 +1425,12 @@ O le fa'amaoniga o le malaga o le a fai se kopi o le 'aofa'i a'o le'i fa'aauau l
         <translation>Fa'amaonia le toe seti o filifiliga</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Sii i luga i le upega tafaʻilagi o Bitcoin i le ala o le SOCKS5 proxy.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Sii i luga i le upega tafaʻilagi o Litonpay i le ala o le SOCKS5 proxy.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
-        <translation>Sopọ i le netiweke Bitcoin i se faʻaogaina SOCKS5 ese mo auaunaga Tor onion.</translation>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <translation>Sopọ i le netiweke Litonpay i se faʻaogaina SOCKS5 ese mo auaunaga Tor onion.</translation>
     </message>
     <message>
         <source>Continue</source>
@@ -1664,8 +1664,8 @@ O le fa'amaoniga o le malaga o le a fai se kopi o le 'aofa'i a'o le'i fa'aauau l
         <translation>Fa'amaoniga talu ai</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>O faʻamatalaga o loʻo faʻaalia atonu e le o toe faʻafouina. E otometi lava ona faʻatulagaina lau ʻato tupe i le upega Bitcoin pe a maeʻa ona fesoʻotaʻi, ae e leʻi maeʻa lenei faiga.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>O faʻamatalaga o loʻo faʻaalia atonu e le o toe faʻafouina. E otometi lava ona faʻatulagaina lau ʻato tupe i le upega Litonpay pe a maeʻa ona fesoʻotaʻi, ae e leʻi maeʻa lenei faiga.</translation>
     </message>
     <message>
         <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>

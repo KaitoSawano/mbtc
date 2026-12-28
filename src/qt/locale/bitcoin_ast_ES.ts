@@ -92,14 +92,14 @@
         <translation>Hubo un error intentando guardar la llista de direcciones en %1. Por favor, intenta de nuevo. </translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Estes son les tuyes direcciones de Bitcoin pa recibir pagos. Usa el botón 'Crear nueva dirección de recibimientu' na solapa de recibir pa crear nueves direcciones.
+        <translation>Estes son les tuyes direcciones de Litonpay pa recibir pagos. Usa el botón 'Crear nueva dirección de recibimientu' na solapa de recibir pa crear nueves direcciones.
 La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Estes son les tuyes direcciones de Bitcoin pa mandar pagos. Siempre revisa la cantidá y la dirección de recibimientu antes de mandar los coins.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Estes son les tuyes direcciones de Litonpay pa mandar pagos. Siempre revisa la cantidá y la dirección de recibimientu antes de mandar los coins.</translation>
     </message>
 </context>
 <context>
@@ -293,7 +293,7 @@ La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
         <translation>Cliente %1</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /></translation>
     </message>
@@ -477,12 +477,12 @@ La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
         <translation>Cargar PSBT dende el &amp;portapapeles…</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Cargar Transacción de Bitcoin Parcialmente Firmada</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Cargar Transacción de Litonpay Parcialmente Firmada</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Cargar Transacción de Bitcoin Parcialmente Firmada dende el portapapeles</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Cargar Transacción de Litonpay Parcialmente Firmada dende el portapapeles</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -531,8 +531,8 @@ La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
         <translation>Abrir cartera</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Abrir un bitcoin: URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Abrir un litonpay: URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -563,8 +563,8 @@ La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
         <translation>Zarrar l'aplicación</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Solicitar pagamientos (xenera códigos QR y bitcoin: URIs)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Solicitar pagamientos (xenera códigos QR y litonpay: URIs)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -586,8 +586,8 @@ La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
         <translation>&amp;Amosar</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Enviar monedas a una dirección de Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Enviar monedas a una dirección de Litonpay</translation>
     </message>
     <message>
         <source>Show Peers tab</source>
@@ -607,8 +607,8 @@ La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
         <translation>Amosar información sobre Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Amosar el mensaxe d’ayuda de %1 pa ver una llista de les posibles opciones de la llinia de comandos de Bitcoin</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Amosar el mensaxe d’ayuda de %1 pa ver una llista de les posibles opciones de la llinia de comandos de Litonpay</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -623,8 +623,8 @@ La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
         <translation>Firmar &amp;mensaje…</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Firmar mensajes con les tuyas direcciones de Bitcoin pa probar que les tienes</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Firmar mensajes con les tuyas direcciones de Litonpay pa probar que les tienes</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -647,8 +647,8 @@ La firma ye possible solamentu con direcciones del tipu 'legacy'.</translation>
         <translation>Actualizáu</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Verificar los mensajes pa asegurar que fueron firmados con les direcciones de Bitcoin especificaes</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Verificar los mensajes pa asegurar que fueron firmados con les direcciones de Litonpay especificaes</translation>
     </message>
     <message>
         <source>Wallet Data</source>

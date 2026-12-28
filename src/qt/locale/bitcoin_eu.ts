@@ -96,14 +96,14 @@
         <translation>Akats bat egon da helbide lista %1-ean gordetzen sahiatzean. Mesedez, saiatu berriro.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Hauek dira ordainketak jasotzeko zure Bitcoin helbideak. Helbide berriak sortzeko, erabili 'Jasotzeko helbide berria sortu' botoia "jasotzea" fitxan.
+        <translation>Hauek dira ordainketak jasotzeko zure Litonpay helbideak. Helbide berriak sortzeko, erabili 'Jasotzeko helbide berria sortu' botoia "jasotzea" fitxan.
 Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Hauek dira zuk dirua jaso dezaketen Bitcoin helbideak. Egiaztatu beti diru-kopurua eta dirua jasoko duen helbidea zuzen egon daitezen, txanponak bidali baino lehen.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Hauek dira zuk dirua jaso dezaketen Litonpay helbideak. Egiaztatu beti diru-kopurua eta dirua jasoko duen helbidea zuzen egon daitezen, txanponak bidali baino lehen.</translation>
     </message>
 </context>
 <context>
@@ -297,7 +297,7 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>%1 bezeroa</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /></translation>
     </message>
@@ -537,12 +537,12 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>kargatu PSBT arbeletik...</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Partzialki sinatutako Bitcoin transakzioa kargatu</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Partzialki sinatutako Litonpay transakzioa kargatu</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Partzialki sinatutako Bitcoin transakzioa kargatu arbeletik</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Partzialki sinatutako Litonpay transakzioa kargatu arbeletik</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -591,7 +591,7 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>Diruzorroa zabaldu</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
+        <source>Open a litonpay: URI</source>
         <translation>Ireki bitcoin bat: URI</translation>
     </message>
     <message>
@@ -631,8 +631,8 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>Aplikaziotik irten</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Ordainketak eskatu (QR kodeak eta bitcoin: URIak sortzen ditu)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Ordainketak eskatu (QR kodeak eta litonpay: URIak sortzen ditu)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -671,8 +671,8 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>Gorde watch-only zorroaren esportazioa</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Bidali txanponak Bitcoin helbide batera</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Bidali txanponak Litonpay helbide batera</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -696,8 +696,8 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>Erakutsi Qt-ren buruzko informazioa</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Erakutsi %1(r)en laguntza-mezua Bitcoin-en komando-lerroko aukera posibleen zerrenda lortzeko.</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Erakutsi %1(r)en laguntza-mezua Litonpay-en komando-lerroko aukera posibleen zerrenda lortzeko.</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -712,8 +712,8 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>sinatu &amp;mezua</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Sinatu mezuak Bitcoinen helbideekin, jabetza frogatzeko.</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Sinatu mezuak Litonpayen helbideekin, jabetza frogatzeko.</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -746,8 +746,8 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>Eguneratua</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Egiaztatu mesua Bitcoin helbide espezifikoarekin erregistratu direla ziurtatzeko</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Egiaztatu mesua Litonpay helbide espezifikoarekin erregistratu direla ziurtatzeko</translation>
     </message>
     <message>
         <source>Wallet Data</source>
@@ -1073,8 +1073,8 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>Sartutako "%1" helbidea dagoeneko dago helbide-liburuan "%2" etiketa duela.</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Sartutako "%1" helbidea ez da baliozko Bitcoin helbide bat.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Sartutako "%1" helbidea ez da baliozko Litonpay helbide bat.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>
@@ -1126,8 +1126,8 @@ Sinatzea soilik posible da 'legacy' motako helbideekin.</translation>
         <translation>GB</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>%1Bitcoin bloke-katearen kopia bat deskargatu eta gordeko du.</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>%1Litonpay bloke-katearen kopia bat deskargatu eta gordeko du.</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1496,8 +1496,8 @@ Migrazio-prozesuak zorroaren segurtasun-kopia bat sortuko du migratu aurretik. S
         <translation>Sarbide konexioak baimendu</translation>
     </message>
     <message>
-        <source>Automatically open the Bitcoin client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>Bitcoin bezeroaren portua automatikoki ireki router-ean. Honek bakarrik funtzionatzen du zure router-ak PCP edo NAT-PMP onartzen badu eta gaituta badago. Kanpoko portua ausazkoa izan daiteke.</translation>
+        <source>Automatically open the Litonpay client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>Litonpay bezeroaren portua automatikoki ireki router-ean. Honek bakarrik funtzionatzen du zure router-ak PCP edo NAT-PMP onartzen badu eta gaituta badago. Kanpoko portua ausazkoa izan daiteke.</translation>
     </message>
     <message>
         <source>Automatically start %1 after logging in to the system.</source>
@@ -1537,12 +1537,12 @@ Migrazio-prozesuak zorroaren segurtasun-kopia bat sortuko du migratu aurretik. S
         <translation>Berretsi aukeren berrezarpena</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Bitcoin sarearekin konektatu SOCKS5 proxy baten bidez.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Litonpay sarearekin konektatu SOCKS5 proxy baten bidez.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
-        <translation>Bitcoin sarearekin konektatu Tor onion zerbitzuetarako bereizitako SOCKS5 proxy baten bidez.</translation>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <translation>Litonpay sarearekin konektatu Tor onion zerbitzuetarako bereizitako SOCKS5 proxy baten bidez.</translation>
     </message>
     <message>
         <source>Continue</source>
@@ -1793,8 +1793,8 @@ Migrazio-prozesuak zorroaren segurtasun-kopia bat sortuko du migratu aurretik. S
         <translation>Transakzio berriak</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Erakutsitako informazioa zaharkituta egon daiteke. Zure zorroak automatikoki sinkronizatzen du Bitcoin sarearekin konexioa ezarri ondoren, baina prozesu hori oraindik ez da amaitu.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Erakutsitako informazioa zaharkituta egon daiteke. Zure zorroak automatikoki sinkronizatzen du Litonpay sarearekin konexioa ezarri ondoren, baina prozesu hori oraindik ez da amaitu.</translation>
     </message>
     <message>
         <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
@@ -1952,8 +1952,8 @@ Migrazio-prozesuak zorroaren segurtasun-kopia bat sortuko du migratu aurretik. S
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>'bitcoin://' is not a valid URI. Use 'bitcoin:' instead.</source>
-        <translation>'bitcoin://' ez da URI balioduna. Erabili 'bitcoin:' horren ordez.</translation>
+        <source>'litonpay://' is not a valid URI. Use 'litonpay:' instead.</source>
+        <translation>'litonpay://' ez da URI balioduna. Erabili 'litonpay:' horren ordez.</translation>
     </message>
     <message>
         <source>Cannot process payment request because BIP70 is not supported.
@@ -1964,8 +1964,8 @@ BIP70en segurtasun-gabezia zabalengatik, irmoki gomendatzen da merkatariek diru-
 Errore hau jasotzen baduzu, merkatariei BIP21-arekin bateragarria den URI bat emateko eskatu beharko zenieke</translation>
     </message>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Ezin da Bitcoin abiarazi: klik-ordaintzeko kudeatzailea.</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Ezin da Litonpay abiarazi: klik-ordaintzeko kudeatzailea.</translation>
     </message>
     <message>
         <source>Payment request error</source>
@@ -1976,8 +1976,8 @@ Errore hau jasotzen baduzu, merkatariei BIP21-arekin bateragarria den URI bat em
         <translation>Ordainketa eskaera fitxategiaren kudeaketa.</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid Bitcoin address or malformed URI parameters.</source>
-        <translation>URIa ezin da analizatu! Hau Bitcoin helbide baliogabe batek edo gaizki osatutako URI parametroek eragin dezakete.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid Litonpay address or malformed URI parameters.</source>
+        <translation>URIa ezin da analizatu! Hau Litonpay helbide baliogabe batek edo gaizki osatutako URI parametroek eragin dezakete.</translation>
     </message>
     <message>
         <source>URI handling</source>
@@ -2121,8 +2121,8 @@ Errore hau jasotzen baduzu, merkatariei BIP21-arekin bateragarria den URI bat em
         <translation>"%1" barneratua</translation>
     </message>
     <message>
-        <source>Enter a Bitcoin address (e.g. %1)</source>
-        <translation>Sartu Bitcoin helbide bat (adibidez:%1 )</translation>
+        <source>Enter a Litonpay address (e.g. %1)</source>
+        <translation>Sartu Litonpay helbide bat (adibidez:%1 )</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -2456,8 +2456,8 @@ Errore hau jasotzen baduzu, merkatariei BIP21-arekin bateragarria den URI bat em
         <translation>Sareko jarduera desgaituta</translation>
     </message>
     <message>
-        <source>Network addresses that your Bitcoin node is currently using to communicate with other nodes.</source>
-        <translation>Zure Bitcoin nodoak beste nodoekin komunikatzeko une honetan erabiltzen dituen sare-helbideak.</translation>
+        <source>Network addresses that your Litonpay node is currently using to communicate with other nodes.</source>
+        <translation>Zure Litonpay nodoak beste nodoekin komunikatzeko une honetan erabiltzen dituen sare-helbideak.</translation>
     </message>
     <message>
         <source>Never</source>
@@ -2744,8 +2744,8 @@ Kontsola hau erabiltzeko informazio gehiago nahi izanez gero, idatzi .
         <translation>Ordainketa-eskaerari erantsitako mezu aukerakoa, eta igorleari bistara dakiokeena.</translation>
     </message>
     <message>
-        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Bitcoin network.</source>
-        <translation>Ordainketa eskaerari erants dakiokeen mezu aukerakoa, eskaera irekitzen denean bistaratuko dena. Oharra: mezua ez da Bitcoin sarean zehar bidaliko ordainketarekin batera.</translation>
+        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Litonpay network.</source>
+        <translation>Ordainketa eskaerari erants dakiokeen mezu aukerakoa, eskaera irekitzen denean bistaratuko dena. Oharra: mezua ez da Litonpay sarean zehar bidaliko ordainketarekin batera.</translation>
     </message>
     <message>
         <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
@@ -3063,8 +3063,8 @@ Kontsola hau erabiltzeko informazio gehiago nahi izanez gero, idatzi .
         <translation>Sortu sinatu gabea</translation>
     </message>
     <message>
-        <source>Creates a Partially Signed Bitcoin Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-        <translation>Partzialki Sinatutako Bitcoin Transakzio (PSBT) bat sortzen du, adibidez, lineaz kanpoko %1 zorro batekin edo PSBT bateragarria den hardware-zorro batekin erabiltzeko.</translation>
+        <source>Creates a Partially Signed Litonpay Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <translation>Partzialki Sinatutako Litonpay Transakzio (PSBT) bat sortzen du, adibidez, lineaz kanpoko %1 zorro batekin edo PSBT bateragarria den hardware-zorro batekin erabiltzeko.</translation>
     </message>
     <message>
         <source>Custom change address</source>
@@ -3140,9 +3140,9 @@ Kontsola hau erabiltzeko informazio gehiago nahi izanez gero, idatzi .
         <translation>Zati batean sinatutako transakzioa (bitarra)</translation>
     </message>
     <message>
-        <source>Please, review your transaction proposal. This will produce a Partially Signed Bitcoin Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction proposal. This will produce a Partially Signed Litonpay Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-        <translation>Mesedez, berrikusi zure transakzio-proposamena. Honek Zati Batez Sinatutako Bitcoin Transakzio bat (PSBT) sortuko du, eta hori gorde edo kopiatu dezakezu, ondoren sinatzeko, adibidez, lineaz kanpoko %1 zorro batekin edo PSBT bateragarria den hardware zorro batekin.</translation>
+        <translation>Mesedez, berrikusi zure transakzio-proposamena. Honek Zati Batez Sinatutako Litonpay Transakzio bat (PSBT) sortuko du, eta hori gorde edo kopiatu dezakezu, ondoren sinatzeko, adibidez, lineaz kanpoko %1 zorro batekin edo PSBT bateragarria den hardware zorro batekin.</translation>
     </message>
     <message>
         <source>Please, review your transaction.</source>
@@ -3150,10 +3150,10 @@ Kontsola hau erabiltzeko informazio gehiago nahi izanez gero, idatzi .
         <translation>Mesedez, berrikusi zure transakzioa.</translation>
     </message>
     <message>
-        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Bitcoin Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Litonpay Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
         <translation>Euskara Jasoa dijo:
-Mesedez, berrikusi zure transakzioa. Transakzio hau sor eta bidali dezakezu, edo bestela, Partzialki Sinatutako Bitcoin Transakzio (PSBT) bat sor dezakezu; hori gorde edo kopiatu, eta ondoren, adibidez, lineaz kanpoko %1 zorro batekin edo PSBT bateragarria den hardware-zorro batekin sinatu.</translation>
+Mesedez, berrikusi zure transakzioa. Transakzio hau sor eta bidali dezakezu, edo bestela, Partzialki Sinatutako Litonpay Transakzio (PSBT) bat sor dezakezu; hori gorde edo kopiatu, eta ondoren, adibidez, lineaz kanpoko %1 zorro batekin edo PSBT bateragarria den hardware-zorro batekin sinatu.</translation>
     </message>
     <message>
         <source>Quantity:</source>
@@ -3256,8 +3256,8 @@ Oharra: Komisioa byte bakoitzeko kalkulatzen denez, "100 satoshi kvB bakoitzeko"
         <translation>Abisua: Une honetan ezinezkoa da komisioaren estimazioa egitea.</translation>
     </message>
     <message>
-        <source>Warning: Invalid Bitcoin address</source>
-        <translation>Abisua: Bitcoin helbide baliogabea</translation>
+        <source>Warning: Invalid Litonpay address</source>
+        <translation>Abisua: Litonpay helbide baliogabea</translation>
     </message>
     <message>
         <source>Warning: Unknown change address</source>
@@ -3292,8 +3292,8 @@ Geroago komisioa handitu dezakezu.</translation>
         <translation>&amp;Etiketa:</translation>
     </message>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
-        <translation>Bitcoin: URIari erantsitako mezua, transakzioarekin batera gordeko dena zure kontsultarako. Oharra: Mezu hau ez da Bitcoin sarean zehar bidaliko.</translation>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
+        <translation>Litonpay: URIari erantsitako mezua, transakzioarekin batera gordeko dena zure kontsultarako. Oharra: Mezu hau ez da Litonpay sarean zehar bidaliko.</translation>
     </message>
     <message>
         <source>A&amp;mount:</source>
@@ -3328,8 +3328,8 @@ Geroago komisioa handitu dezakezu.</translation>
         <translation>Kendu komisioa zenbatekotik</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
-        <translation>Ordaina bidaltzeko Bitcoin helbidea</translation>
+        <source>The Litonpay address to send the payment to</source>
+        <translation>Ordaina bidaltzeko Litonpay helbidea</translation>
     </message>
     <message>
         <source>The amount to send in the selected unit</source>
@@ -3461,12 +3461,12 @@ Geroago komisioa handitu dezakezu.</translation>
         <translation>Sinadurak - Mezu bat Sinatu / Egiaztatu</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
-        <translation>Mezua sinatzeko erabili zen Bitcoin helbidea</translation>
+        <source>The Litonpay address the message was signed with</source>
+        <translation>Mezua sinatzeko erabili zen Litonpay helbidea</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
-        <translation>Mezua sinatzeko erabiliko den Bitcoin helbidea</translation>
+        <source>The Litonpay address to sign the message with</source>
+        <translation>Mezua sinatzeko erabiliko den Litonpay helbidea</translation>
     </message>
     <message>
         <source>The entered address does not refer to a legacy (P2PKH) key. Message signing for SegWit and other non-P2PKH address types is not supported in this version of %1. Please check the address and try again.</source>
@@ -3497,8 +3497,8 @@ Geroago komisioa handitu dezakezu.</translation>
         <translation>&amp;Egiaztatu Mezua</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Egiaztatu mezua, zehaztutako Bitcoin helbidearekin sinatua izan zela bermatzeko</translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Egiaztatu mezua, zehaztutako Litonpay helbidearekin sinatua izan zela bermatzeko</translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>

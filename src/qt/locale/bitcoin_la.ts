@@ -54,7 +54,7 @@
         <translation>Exporta data in hac tabella in plicam</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
         <translation>Hae sunt inscriptiones mittendi pensitationes.  Semper inspice quantitatem et inscriptionem accipiendi antequam nummos mittis.</translation>
     </message>
 </context>
@@ -178,7 +178,7 @@
         <translation>%1 post</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /></translation>
     </message>
@@ -271,8 +271,8 @@
         <translation>Exi applicatione</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Mitte nummos ad inscriptionem Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Mitte nummos ad inscriptionem Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -287,8 +287,8 @@
         <translation>Monstra informationem de Qt</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Signa nuntios cum tuis inscriptionibus Bitcoin ut demonstres te eas possidere</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Signa nuntios cum tuis inscriptionibus Litonpay ut demonstres te eas possidere</translation>
     </message>
     <message>
         <source>Tabs toolbar</source>
@@ -303,8 +303,8 @@
         <translation>Recentissimo</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Verifica nuntios ut certus sis eos signatos esse cum specificatis inscriptionibus Bitcoin</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Verifica nuntios ut certus sis eos signatos esse cum specificatis inscriptionibus Litonpay</translation>
     </message>
     <message>
         <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;locked&lt;/b&gt;</source>
@@ -392,8 +392,8 @@
         <translation>Nova inscriptio mittendi</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Inscriptio inserta "%1" non valida inscriptio Bitcoin est.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Inscriptio inserta "%1" non valida inscriptio Litonpay est.</translation>
     </message>
     </context>
 <context>
@@ -496,8 +496,8 @@
         <translation>&amp;Fenestra</translation>
     </message>
     <message>
-        <source>Automatically open the Bitcoin client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>Automatice aperi portum clientis Bitcoin in itineratore. Hoc solum operatur cum itinerator tuus PCP vel NAT-PMP sustinet et id activum est. Portus externus fortuitus esse potest.</translation>
+        <source>Automatically open the Litonpay client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>Automatice aperi portum clientis Litonpay in itineratore. Hoc solum operatur cum itinerator tuus PCP vel NAT-PMP sustinet et id activum est. Portus externus fortuitus esse potest.</translation>
     </message>
     <message>
         <source>Choose the default subdivision unit to show in the interface and when sending coins.</source>
@@ -573,8 +573,8 @@
         <translation>Fossum pendendum quod nondum maturum est</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Monstrata informatio fortasse non recentissima est.  Tuum cassidile per se synchronizat cum rete Bitcoin postquam conexio constabilita est, sed hoc actio nondum perfecta est.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Monstrata informatio fortasse non recentissima est.  Tuum cassidile per se synchronizat cum rete Litonpay postquam conexio constabilita est, sed hoc actio nondum perfecta est.</translation>
     </message>
     </context>
 <context>
@@ -595,8 +595,8 @@
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Bitcoin incipere non potest: cliccare-ad-pensandum handler</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Litonpay incipere non potest: cliccare-ad-pensandum handler</translation>
     </message>
     <message>
         <source>URI handling</source>
@@ -971,8 +971,8 @@
         <translation>Verifica &amp;Nuntium</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Verifica nuntium ut cures signatum esse cum specifica inscriptione Bitcoin</translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Verifica nuntium ut cures signatum esse cum specifica inscriptione Litonpay</translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>

@@ -84,13 +84,13 @@
         <translation>Došlo je do greške kod spašavanja liste adresa na %1. Molimo pokušajte ponovo.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Ovo su vaše Bitcoin adrese za primanje uplata. Upotrijebite dugme 'Stvori novu adresu prijema' na kartici primanja da biste kreirali nove adrese. Potpisivanje je moguće samo s adresama tipa 'legacy'.</translation>
+        <translation>Ovo su vaše Litonpay adrese za primanje uplata. Upotrijebite dugme 'Stvori novu adresu prijema' na kartici primanja da biste kreirali nove adrese. Potpisivanje je moguće samo s adresama tipa 'legacy'.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Ovo su vaše Bitcoin adrese za slanje novca. Uvijek provjerite iznos i adresu primaoca prije slanja novca.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Ovo su vaše Litonpay adrese za slanje novca. Uvijek provjerite iznos i adresu primaoca prije slanja novca.</translation>
     </message>
 </context>
 <context>
@@ -260,7 +260,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>%1 klijent</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /><numerusform /></translation>
     </message>
@@ -462,11 +462,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Posljednji primljeni blok generiran je prije %1.</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Učitajte Djelomično Potpisanu Bitcoin Transakciju</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Učitajte Djelomično Potpisanu Litonpay Transakciju</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
         <translation>Učitajte djelomično potpisanu bitcoin transakciju iz međuspremnika</translation>
     </message>
     <message>
@@ -503,8 +503,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Otvorite Novčanik</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Otvorite bitcoin: URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Otvorite litonpay: URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -539,12 +539,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Zatvori aplikaciju</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Zatražite uplate (generira QR kodove i bitcoin: URI-je)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Zatražite uplate (generira QR kodove i litonpay: URI-je)</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Pošaljite kovanice na Bitcoin adresu</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Pošaljite kovanice na Litonpay adresu</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -563,8 +563,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Prikaži informacije o Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Pokažite %1 poruku za pomoć da biste dobili listu s mogućim opcijama Bitcoin naredbenog retka</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Pokažite %1 poruku za pomoć da biste dobili listu s mogućim opcijama Litonpay naredbenog retka</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -579,8 +579,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Potpiši &amp;poruku…</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Potpišite poruke sa svojim Bitcoin adresama da biste dokazali da ste njihov vlasnik</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Potpišite poruke sa svojim Litonpay adresama da biste dokazali da ste njihov vlasnik</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -609,8 +609,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>U toku</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Potvrdite poruke kako biste bili sigurni da su potpisane navedenim Bitcoin adresama</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Potvrdite poruke kako biste bili sigurni da su potpisane navedenim Litonpay adresama</translation>
     </message>
     <message>
         <source>Wallet Name</source>
@@ -853,8 +853,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Unesena adresa "%1" već je u adresaru sa oznakom "%2".</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Unesena adresa "%1" nije važeća Bitcoin adresa.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Unesena adresa "%1" nije važeća Litonpay adresa.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>
@@ -902,8 +902,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
 <context>
     <name>Intro</name>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>%1 će preuzeti i pohraniti kopiju lanca Bitcoin blokova.</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>%1 će preuzeti i pohraniti kopiju lanca Litonpay blokova.</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1064,8 +1064,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Automatski pokreni %1 nakon prijave u sistem.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Povežite se s Bitcoin mrežom putem SOCKS5 proxyja.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Povežite se s Litonpay mrežom putem SOCKS5 proxyja.</translation>
     </message>
     <message>
         <source>Error</source>
@@ -1151,8 +1151,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Nedavne transakcije</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Moguće je da su prikazane informacije zastarjele.Vaš novčanik se automatski sinhronizira sa Bitcoin mrežom nakon što je konekcija uspostavljena, ali proces nije još uvijek dovršen.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Moguće je da su prikazane informacije zastarjele.Vaš novčanik se automatski sinhronizira sa Litonpay mrežom nakon što je konekcija uspostavljena, ali proces nije još uvijek dovršen.</translation>
     </message>
     </context>
 <context>

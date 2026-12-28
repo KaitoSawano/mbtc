@@ -89,13 +89,13 @@
 Försök igen.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Detta är dina Bitcoinadresser för att ta emot betalningar. Använd knappen 'Skapa ny mottagaradress' i mottagsfliken för att skapa nya adresser. Signering är bara tillgänglig för adresser av typen 'legacy'</translation>
+        <translation>Detta är dina Litonpayadresser för att ta emot betalningar. Använd knappen 'Skapa ny mottagaradress' i mottagsfliken för att skapa nya adresser. Signering är bara tillgänglig för adresser av typen 'legacy'</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Detta är dina Bitcoin-adresser för att skicka betalningar. Kontrollera alltid belopp och mottagaradress innan du skickar bitcoin.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Detta är dina Litonpay-adresser för att skicka betalningar. Kontrollera alltid belopp och mottagaradress innan du skickar bitcoin.</translation>
     </message>
 </context>
 <context>
@@ -289,7 +289,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>%1-klient</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /></translation>
     </message>
@@ -505,12 +505,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Ladda PSBT från &amp;urklipp...</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Läs in Delvis signerad Bitcoin transaktion (PSBT)</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Läs in Delvis signerad Litonpay transaktion (PSBT)</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Läs in Delvis signerad Bitcoin transaktion (PSBT) från urklipp</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Läs in Delvis signerad Litonpay transaktion (PSBT) från urklipp</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -559,8 +559,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Öppna plånbok</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Öppna en bitcoin:-URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Öppna en litonpay:-URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -599,8 +599,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Avsluta programmet</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Begär betalningar (skapar QR-koder och bitcoin: -URIer)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Begär betalningar (skapar QR-koder och litonpay: -URIer)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -622,8 +622,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>V&amp;isa</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Skicka bitcoin till en Bitcoin-adress</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Skicka bitcoin till en Litonpay-adress</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -647,8 +647,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Visa information om Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Visa %1 hjälpmeddelande för att få en lista med möjliga Bitcoin kommandoradsalternativ.</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Visa %1 hjälpmeddelande för att få en lista med möjliga Litonpay kommandoradsalternativ.</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -663,8 +663,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Signera &amp;meddelandet...</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Signera meddelanden med dina Bitcoin-adresser för att bevisa att du äger dem</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Signera meddelanden med dina Litonpay-adresser för att bevisa att du äger dem</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -693,8 +693,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Uppdaterad</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Verifiera meddelanden för att vara säker på att de signerades med angivna Bitcoin-adresser</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Verifiera meddelanden för att vara säker på att de signerades med angivna Litonpay-adresser</translation>
     </message>
     <message>
         <source>Wallet Data</source>
@@ -1012,8 +1012,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Den angivna adressen "%1" finns redan i adressboken med etikett "%2".</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Den angivna adressen "%1" är inte en giltig Bitcoin-adress.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Den angivna adressen "%1" är inte en giltig Litonpay-adress.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>
@@ -1061,8 +1061,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>GB</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>%1 kommer att ladda ner och lagra en kopia av Bitcoins blockkedja.</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>%1 kommer att ladda ner och lagra en kopia av Litonpays blockkedja.</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1398,12 +1398,12 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>Bekräfta att alternativen ska återställs</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Anslut till Bitcoin-nätverket genom en SOCKS5-proxy.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Anslut till Litonpay-nätverket genom en SOCKS5-proxy.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
-        <translation>Anslut till Bitcoin-nätverket genom en separat SOCKS5-proxy för onion-tjänster genom Tor.</translation>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <translation>Anslut till Litonpay-nätverket genom en separat SOCKS5-proxy för onion-tjänster genom Tor.</translation>
     </message>
     <message>
         <source>Continue</source>
@@ -1611,8 +1611,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>Nyligen genomförda transaktioner</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Den visade informationen kan vara inaktuell. Plånboken synkroniseras automatiskt med Bitcoin-nätverket efter att anslutningen är upprättad, men denna process har inte slutförts ännu.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Den visade informationen kan vara inaktuell. Plånboken synkroniseras automatiskt med Litonpay-nätverket efter att anslutningen är upprättad, men denna process har inte slutförts ännu.</translation>
     </message>
     <message>
         <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
@@ -1741,12 +1741,12 @@ Om den här plånboken innehåller lösbara</translation>
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>'bitcoin://' is not a valid URI. Use 'bitcoin:' instead.</source>
-        <translation>'bitcoin://' är inte en accepterad URI. Använd 'bitcoin:' istället.</translation>
+        <source>'litonpay://' is not a valid URI. Use 'litonpay:' instead.</source>
+        <translation>'litonpay://' är inte en accepterad URI. Använd 'litonpay:' istället.</translation>
     </message>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Kan inte starta bitcoin: klicka-och-betala hanteraren</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Kan inte starta litonpay: klicka-och-betala hanteraren</translation>
     </message>
     <message>
         <source>Payment request error</source>
@@ -1757,8 +1757,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>Hantering av betalningsbegäransfil</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid Bitcoin address or malformed URI parameters.</source>
-        <translation>URI kan inte parsas! Detta kan orsakas av en ogiltig Bitcoin-adress eller felaktiga URI-parametrar.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid Litonpay address or malformed URI parameters.</source>
+        <translation>URI kan inte parsas! Detta kan orsakas av en ogiltig Litonpay-adress eller felaktiga URI-parametrar.</translation>
     </message>
     <message>
         <source>URI handling</source>
@@ -1880,8 +1880,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>Inbäddad "%1"</translation>
     </message>
     <message>
-        <source>Enter a Bitcoin address (e.g. %1)</source>
-        <translation>Ange en Bitcoin-adress (t.ex. %1)</translation>
+        <source>Enter a Litonpay address (e.g. %1)</source>
+        <translation>Ange en Litonpay-adress (t.ex. %1)</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -2297,8 +2297,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>En valfri etikett att associera med den nya mottagaradressen.</translation>
     </message>
     <message>
-        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Bitcoin network.</source>
-        <translation>Ett valfritt meddelande att bifoga betalningsbegäran, vilket visas när begäran öppnas. Obs: Meddelandet kommer inte att sändas med betalningen över Bitcoin-nätverket.</translation>
+        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Litonpay network.</source>
+        <translation>Ett valfritt meddelande att bifoga betalningsbegäran, vilket visas när begäran öppnas. Obs: Meddelandet kommer inte att sändas med betalningen över Litonpay-nätverket.</translation>
     </message>
     <message>
         <source>Clear</source>
@@ -2586,8 +2586,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>Sk&amp;apa Osignerad</translation>
     </message>
     <message>
-        <source>Creates a Partially Signed Bitcoin Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-        <translation>Skapar en delvis signerad Bitcoin transaktion (PSBT) att använda vid t.ex. en offline %1 plånbok, eller en PSBT-kompatibel hårdvaruplånbok.</translation>
+        <source>Creates a Partially Signed Litonpay Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <translation>Skapar en delvis signerad Litonpay transaktion (PSBT) att använda vid t.ex. en offline %1 plånbok, eller en PSBT-kompatibel hårdvaruplånbok.</translation>
     </message>
     <message>
         <source>Custom change address</source>
@@ -2640,9 +2640,9 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>PSBT sparad</translation>
     </message>
     <message>
-        <source>Please, review your transaction proposal. This will produce a Partially Signed Bitcoin Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction proposal. This will produce a Partially Signed Litonpay Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-        <translation>Verifiera ditt transaktionsförslag. Det kommer skapas en delvis signerad Bitcoin transaktion (PSBT) som du kan spara eller kopiera och sen signera med t.ex. en offline %1 plånbok, eller en PSBT-kompatibel hårdvaruplånbok.</translation>
+        <translation>Verifiera ditt transaktionsförslag. Det kommer skapas en delvis signerad Litonpay transaktion (PSBT) som du kan spara eller kopiera och sen signera med t.ex. en offline %1 plånbok, eller en PSBT-kompatibel hårdvaruplånbok.</translation>
     </message>
     <message>
         <source>Please, review your transaction.</source>
@@ -2718,8 +2718,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>Varning: Avgiftsuppskattning är för närvarande inte möjlig.</translation>
     </message>
     <message>
-        <source>Warning: Invalid Bitcoin address</source>
-        <translation>Varning: Ogiltig Bitcoin-adress</translation>
+        <source>Warning: Invalid Litonpay address</source>
+        <translation>Varning: Ogiltig Litonpay-adress</translation>
     </message>
     <message>
         <source>Warning: Unknown change address</source>
@@ -2745,8 +2745,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>&amp;Etikett:</translation>
     </message>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
-        <translation>Ett meddelande som bifogades bitcoin: -URIn och som sparas med transaktionen som referens. Obs: Meddelandet sänds inte över Bitcoin-nätverket.</translation>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
+        <translation>Ett meddelande som bifogades litonpay: -URIn och som sparas med transaktionen som referens. Obs: Meddelandet sänds inte över Litonpay-nätverket.</translation>
     </message>
     <message>
         <source>A&amp;mount:</source>
@@ -2781,8 +2781,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>S&amp;ubtrahera avgiften från beloppet</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
-        <translation>Bitcoin-adress att sända betalning till</translation>
+        <source>The Litonpay address to send the payment to</source>
+        <translation>Litonpay-adress att sända betalning till</translation>
     </message>
     <message>
         <source>The amount to send in the selected unit</source>
@@ -2910,12 +2910,12 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>Signaturer - Signera / Verifiera ett meddelande</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
-        <translation>Bitcoin-adress som meddelandet signerades med</translation>
+        <source>The Litonpay address the message was signed with</source>
+        <translation>Litonpay-adress som meddelandet signerades med</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
-        <translation>Bitcoin-adress att signera meddelandet med</translation>
+        <source>The Litonpay address to sign the message with</source>
+        <translation>Litonpay-adress att signera meddelandet med</translation>
     </message>
     <message>
         <source>The entered address is invalid.</source>
@@ -2942,8 +2942,8 @@ Om den här plånboken innehåller lösbara</translation>
         <translation>Verifiera &amp;meddelande</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Verifiera meddelandet för att vara säker på att det signerades med angiven Bitcoin-adress</translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Verifiera meddelandet för att vara säker på att det signerades med angiven Litonpay-adress</translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>

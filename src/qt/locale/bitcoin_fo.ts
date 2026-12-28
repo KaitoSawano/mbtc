@@ -96,14 +96,14 @@
         <translation>Villa undir goymslu av adressuskrá í %1. Vinaliga royn aftur.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Hetta eru tínar Bitcoin adressur at móttakað við. Vel 'Framleið nýggja inngjaldsadressu', undir Móttak-skiljiblaðnum fyri at útroknað nýggjar adressur.
+        <translation>Hetta eru tínar Litonpay adressur at móttakað við. Vel 'Framleið nýggja inngjaldsadressu', undir Móttak-skiljiblaðnum fyri at útroknað nýggjar adressur.
 Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Hetta eru goymdar Bitcoin adressur at senda til. Kanna altíð upphæddina og útgjaldsadressuna áðrenn hvørja flyting.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Hetta eru goymdar Litonpay adressur at senda til. Kanna altíð upphæddina og útgjaldsadressuna áðrenn hvørja flyting.</translation>
     </message>
 </context>
 <context>
@@ -297,9 +297,9 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>%1 viðskiftari</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
-        <translation><numerusform>%n virkið samband til Bitcoin netið.</numerusform><numerusform>%n virkin sambond til Bitcoin netið.</numerusform></translation>
+        <translation><numerusform>%n virkið samband til Litonpay netið.</numerusform><numerusform>%n virkin sambond til Litonpay netið.</numerusform></translation>
     </message>
     <message>
         <source>&amp;About %1</source>
@@ -537,12 +537,12 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>Innles PSBT av setiborði…</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Innles Partvís Undirritaða Bitcoin Flyting</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Innles Partvís Undirritaða Litonpay Flyting</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Innles Partvís Undirritaða Bitcoin Flyting av setiborði</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Innles Partvís Undirritaða Litonpay Flyting av setiborði</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -591,8 +591,8 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>Innles mappu</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Innles eitt bitcoin: URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Innles eitt litonpay: URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -631,8 +631,8 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>Sløkk forrit</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Umbið gjald (framleiður QR kotu og bitcoin: URI'ir)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Umbið gjald (framleiður QR kotu og litonpay: URI'ir)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -671,8 +671,8 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>Goym eygleiðingarmappuúttak</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Send myntir til eina Bitcoin adressu</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Send myntir til eina Litonpay adressu</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -696,8 +696,8 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>Vís kunning um Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Vís %1 hjálpartekstin fyri ein lista við Bitcoin stýriboð-linju møgulleikum</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Vís %1 hjálpartekstin fyri ein lista við Litonpay stýriboð-linju møgulleikum</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -712,8 +712,8 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>&amp;Undirrita boð…</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Undirrita boðini við tíni Bitcoin-adressu fyri at prógva at tey eru tíni</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Undirrita boðini við tíni Litonpay-adressu fyri at prógva at tey eru tíni</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -746,8 +746,8 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>Samstillaður</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Sannroyn boð til tess at tryggja at tey vóru undirritaði av ásettu Bitcoin adressuni</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Sannroyn boð til tess at tryggja at tey vóru undirritaði av ásettu Litonpay adressuni</translation>
     </message>
     <message>
         <source>Wallet Data</source>
@@ -1073,8 +1073,8 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>Inntøppaða adressan "%1" er longu í adressubókini við spjaldrinum "%2".</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Inntøppaða adressan "%1" er ikki ein gildig Bitcoin adressa.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Inntøppaða adressan "%1" er ikki ein gildig Litonpay adressa.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>
@@ -1126,8 +1126,8 @@ Undirritan, av boðum, er einans møgulig fyri 'legacy' (eldri) adressusløg.</t
         <translation>GB</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>%1 tekur niður og goymir eitt avrit av Bitcoin blokkketuni.</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>%1 tekur niður og goymir eitt avrit av Litonpay blokkketuni.</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1493,8 +1493,8 @@ Trygdaravritið verður kallað &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak
         <translation>Loyv &amp;inngangandi sambondum</translation>
     </message>
     <message>
-        <source>Automatically open the Bitcoin client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>Sjálvvirkin upplating av Bitcoin viðskiftara portrið á beinaranum. Hetta virkar bert um tín beinari hevur PCP ella NAT-PMP virkisføri. Ytra portrið kann vera tilvildarligt.</translation>
+        <source>Automatically open the Litonpay client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>Sjálvvirkin upplating av Litonpay viðskiftara portrið á beinaranum. Hetta virkar bert um tín beinari hevur PCP ella NAT-PMP virkisføri. Ytra portrið kann vera tilvildarligt.</translation>
     </message>
     <message>
         <source>Automatically start %1 after logging in to the system.</source>
@@ -1534,12 +1534,12 @@ Trygdaravritið verður kallað &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak
         <translation>Vátta endursetan av stillingum</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Sambind við Bitcoin netið umvegis ein SOCKS5 proxy.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Sambind við Litonpay netið umvegis ein SOCKS5 proxy.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
-        <translation>Sambind við Bitcoin netið umvegis ein serstakan SOCKS5 proxy, til at røkka Tor-onion-tænastum.</translation>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <translation>Sambind við Litonpay netið umvegis ein serstakan SOCKS5 proxy, til at røkka Tor-onion-tænastum.</translation>
     </message>
     <message>
         <source>Continue</source>
@@ -1786,8 +1786,8 @@ Trygdaravritið verður kallað &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak
         <translation>Seinastu flytingar</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Vísta kunningin kann vera ótíðarhóskandi. Tín knútur samstillar við Bitcoin netið, sjálvvirkandi, eftir at samband er fingið við tað; men tann tilgongdin er ikki liðug enn.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Vísta kunningin kann vera ótíðarhóskandi. Tín knútur samstillar við Litonpay netið, sjálvvirkandi, eftir at samband er fingið við tað; men tann tilgongdin er ikki liðug enn.</translation>
     </message>
     <message>
         <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
@@ -1945,8 +1945,8 @@ Trygdaravritið verður kallað &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>'bitcoin://' is not a valid URI. Use 'bitcoin:' instead.</source>
-        <translation>"bitcoin://" er ikki eitt gildigt URI. Brúka ístaðin 'bitcoin:'.</translation>
+        <source>'litonpay://' is not a valid URI. Use 'litonpay:' instead.</source>
+        <translation>"litonpay://" er ikki eitt gildigt URI. Brúka ístaðin 'litonpay:'.</translation>
     </message>
     <message>
         <source>Cannot process payment request because BIP70 is not supported.
@@ -1957,8 +1957,8 @@ Vegnað væl kend trygdarhol í BIP70, er harðliga frámælt at fylgja boðum, 
 Fært tú hesi feilboð, skalt tú biðja seljaran, ella tann vinnurekandi, útflýggja tær eitt BIP21-sínamillumvirki URI.</translation>
     </message>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Bar ikki til at byrja bitcoin: click-to-pay handfaran</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Bar ikki til at byrja litonpay: click-to-pay handfaran</translation>
     </message>
     <message>
         <source>Payment request error</source>
@@ -1969,8 +1969,8 @@ Fært tú hesi feilboð, skalt tú biðja seljaran, ella tann vinnurekandi, útf
         <translation>Fílu-gjaldsumbøn handfaring</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid Bitcoin address or malformed URI parameters.</source>
-        <translation>Bar ikki til at tulkað URI! Tað kann standast av ógildigari Bitcoin adressu ella avskeplaðum URI ávirkjum.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid Litonpay address or malformed URI parameters.</source>
+        <translation>Bar ikki til at tulkað URI! Tað kann standast av ógildigari Litonpay adressu ella avskeplaðum URI ávirkjum.</translation>
     </message>
     <message>
         <source>URI handling</source>
@@ -2109,8 +2109,8 @@ Fært tú hesi feilboð, skalt tú biðja seljaran, ella tann vinnurekandi, útf
         <translation>Viðfest "%1"</translation>
     </message>
     <message>
-        <source>Enter a Bitcoin address (e.g. %1)</source>
-        <translation>Inntøppa eina Bitcoin adressu (t.d. %1)</translation>
+        <source>Enter a Litonpay address (e.g. %1)</source>
+        <translation>Inntøppa eina Litonpay adressu (t.d. %1)</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -2446,8 +2446,8 @@ Fært tú hesi feilboð, skalt tú biðja seljaran, ella tann vinnurekandi, útf
         <translation>Net-virksemi óvirkt</translation>
     </message>
     <message>
-        <source>Network addresses that your Bitcoin node is currently using to communicate with other nodes.</source>
-        <translation>Tín Bitcoin knútur brúkar fylgjandi net-atsetur at samskifta við aðrar knútar.</translation>
+        <source>Network addresses that your Litonpay node is currently using to communicate with other nodes.</source>
+        <translation>Tín Litonpay knútur brúkar fylgjandi net-atsetur at samskifta við aðrar knútar.</translation>
     </message>
     <message>
         <source>Never</source>
@@ -2730,8 +2730,8 @@ Fyri meira upplýsingar um nýtslu av hesi stýristøð, skriva og send %6.
         <translation>Eini valfríð boð ið verða knýtt í gjaldsumbønina og kunnu verða víst fyri sendaranum.</translation>
     </message>
     <message>
-        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Bitcoin network.</source>
-        <translation>Eini valfríð boð at festa í gjaldsumbønina, ið kunnu verða víst, tá umbønin verður latin upp. Hav í huga: Boðini verða ikki send, við gjaldinum, umvegis Bitcoin netið.</translation>
+        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Litonpay network.</source>
+        <translation>Eini valfríð boð at festa í gjaldsumbønina, ið kunnu verða víst, tá umbønin verður latin upp. Hav í huga: Boðini verða ikki send, við gjaldinum, umvegis Litonpay netið.</translation>
     </message>
     <message>
         <source>Base58 (Legacy)</source>
@@ -3057,8 +3057,8 @@ Fyri meira upplýsingar um nýtslu av hesi stýristøð, skriva og send %6.
         <translation>Ger &amp;óundirritaða flyting</translation>
     </message>
     <message>
-        <source>Creates a Partially Signed Bitcoin Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-        <translation>Ger eina Partvís Undirritaða Bitcoin Flyting (PSBT) at nýta við t.d. einum avlinju-%1 mappu, ella eini tólbúnaðarmappu við PSBT hentleika.</translation>
+        <source>Creates a Partially Signed Litonpay Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <translation>Ger eina Partvís Undirritaða Litonpay Flyting (PSBT) at nýta við t.d. einum avlinju-%1 mappu, ella eini tólbúnaðarmappu við PSBT hentleika.</translation>
     </message>
     <message>
         <source>Custom change address</source>
@@ -3134,7 +3134,7 @@ Fyri meira upplýsingar um nýtslu av hesi stýristøð, skriva og send %6.
         <translation>Partvís Undirritað Flyting (Tvítalskotað)</translation>
     </message>
     <message>
-        <source>Please, review your transaction proposal. This will produce a Partially Signed Bitcoin Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction proposal. This will produce a Partially Signed Litonpay Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
         <translation>Vinaliga met um flytingaruppskotið. Hetta ger eina partvís undirritaða bitcoin flyting (PSBT), ið tú kanst goyma ella avrita og síðani undirrita við t.d. eini avlinju %1 mappu, ella eini tólbúnaðarmappu við PSBT hentleika.</translation>
     </message>
@@ -3144,7 +3144,7 @@ Fyri meira upplýsingar um nýtslu av hesi stýristøð, skriva og send %6.
         <translation>Vinaliga met um flytingarsmálutirnar.</translation>
     </message>
     <message>
-        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Bitcoin Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Litonpay Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
         <translation>Vinaliga met um flytingina. Tú kanst gera og senda flytingina, ella gera eina partvís undirritaða bitcoin flyting (PSBT), ið tú kanst goyma ella avrita og síðani undirrita við t.d. eini avlinju %1 mappu, ella eini tólbúnaðarmappu við PSBT hentleika.</translation>
     </message>
@@ -3245,8 +3245,8 @@ Gev gætur: Av tí at avgjaldið verður roknað fyri hvørt být, fer ein avgja
         <translation>Gev gætur: Meting um avgjald er ikki møgulig í løtuni</translation>
     </message>
     <message>
-        <source>Warning: Invalid Bitcoin address</source>
-        <translation>Ávaring: Ógildig Bitcoin adressa</translation>
+        <source>Warning: Invalid Litonpay address</source>
+        <translation>Ávaring: Ógildig Litonpay adressa</translation>
     </message>
     <message>
         <source>Warning: Unknown change address</source>
@@ -3280,8 +3280,8 @@ Gev gætur: Av tí at avgjaldið verður roknað fyri hvørt být, fer ein avgja
         <translation>&amp;Spjaldur:</translation>
     </message>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
-        <translation>Eini boð, ið vóru partur at bitcoin: URI'inum, ið verða goymd saman við flytingini, og sum tú kann brúka sum tilvísing. Hav í huga: Boðini verða ikki send, við gjaldinum, umvegis Bitcoin netið.</translation>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
+        <translation>Eini boð, ið vóru partur at litonpay: URI'inum, ið verða goymd saman við flytingini, og sum tú kann brúka sum tilvísing. Hav í huga: Boðini verða ikki send, við gjaldinum, umvegis Litonpay netið.</translation>
     </message>
     <message>
         <source>A&amp;mount:</source>
@@ -3324,8 +3324,8 @@ Gev gætur: Av tí at avgjaldið verður roknað fyri hvørt být, fer ein avgja
         <translation>&amp;Draga avgjald frá upphædd</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
-        <translation>Bitcoin adressan at rinda til</translation>
+        <source>The Litonpay address to send the payment to</source>
+        <translation>Litonpay adressan at rinda til</translation>
     </message>
     <message>
         <source>The amount to send in the selected unit</source>
@@ -3461,12 +3461,12 @@ Gev gætur: Av tí at avgjaldið verður roknað fyri hvørt být, fer ein avgja
         <translation>Undirskriftir - Undirrita / Vátta eini boð</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
-        <translation>Bitcoin-adressan ið undirskrivaði boðini</translation>
+        <source>The Litonpay address the message was signed with</source>
+        <translation>Litonpay-adressan ið undirskrivaði boðini</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
-        <translation>Bitcoin adressan at undirskriva boðini við</translation>
+        <source>The Litonpay address to sign the message with</source>
+        <translation>Litonpay adressan at undirskriva boðini við</translation>
     </message>
     <message>
         <source>The entered address does not refer to a legacy (P2PKH) key. Message signing for SegWit and other non-P2PKH address types is not supported in this version of %1. Please check the address and try again.</source>
@@ -3497,8 +3497,8 @@ Gev gætur: Av tí at avgjaldið verður roknað fyri hvørt být, fer ein avgja
         <translation>Vátta &amp;boð</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Vátta at boðini vóru undirritað av ásettu Bitcoin adressuni</translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Vátta at boðini vóru undirritað av ásettu Litonpay adressuni</translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>

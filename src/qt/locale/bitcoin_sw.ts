@@ -92,14 +92,14 @@
         <translation>Kulikuwa na kosa jaribu kuokoa orodha ya anwani kwa %1. Tafadhali jaribu tena.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Hizi ndizo anwani zako za Bitcoin za kupokea malipo. Tumia kitufe cha 'Unda anwani mpya ya kupokea' kwenye kichupo cha kupokea ili kuunda anwani mpya.
+        <translation>Hizi ndizo anwani zako za Litonpay za kupokea malipo. Tumia kitufe cha 'Unda anwani mpya ya kupokea' kwenye kichupo cha kupokea ili kuunda anwani mpya.
 Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Hizi ndizo anwani zako za kutuma malipo ya sarafu ya Bitcoin. Hakikisha kila wakati kiwango na anwani ya kupokea kabla ya kutuma sarafu.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Hizi ndizo anwani zako za kutuma malipo ya sarafu ya Litonpay. Hakikisha kila wakati kiwango na anwani ya kupokea kabla ya kutuma sarafu.</translation>
     </message>
 </context>
 <context>
@@ -286,7 +286,7 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
         <translation>%1 mteja</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /></translation>
     </message>
@@ -502,12 +502,12 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
         <translation>Pakia PSBT kutoka &amp;clipboard...</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Pakia Muamala wa Bitcoin Uliosainiwa Kiasi</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Pakia Muamala wa Litonpay Uliosainiwa Kiasi</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Pakia Muamala wa Bitcoin Uliosainiwa Kiasi kutoka kwenye ubao wa kunakili</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Pakia Muamala wa Litonpay Uliosainiwa Kiasi kutoka kwenye ubao wa kunakili</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -556,8 +556,8 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
         <translation>Fungua Pochi</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Fungua bitcoin: URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Fungua litonpay: URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -596,8 +596,8 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
         <translation>Acha programu</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Omba malipo (huzalisha nambari za QR na bitcoin: URIs)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Omba malipo (huzalisha nambari za QR na litonpay: URIs)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -619,8 +619,8 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
         <translation>Jinsi &amp; jinsi</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Tuma sarafu kwa anwani ya Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Tuma sarafu kwa anwani ya Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -644,8 +644,8 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
         <translation>Onyesha habari kuhusu Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Onyesha %1 ujumbe wa usaidizi ili kupata orodha na chaguo zinazowezekana za mstari wa amri za Bitcoin</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Onyesha %1 ujumbe wa usaidizi ili kupata orodha na chaguo zinazowezekana za mstari wa amri za Litonpay</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -660,8 +660,8 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
         <translation>Saini &amp;ujumbe...</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Saini ujumbe na anwani zako za Bitcoin ili kuthibitisha umiliki wao.</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Saini ujumbe na anwani zako za Litonpay ili kuthibitisha umiliki wao.</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -689,8 +689,8 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
         <translation>Imesasishwa</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Hakikisha ujumbe umethibitishwa kuwa ulisainiwa na anwani za Bitcoin zilizotajwa</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Hakikisha ujumbe umethibitishwa kuwa ulisainiwa na anwani za Litonpay zilizotajwa</translation>
     </message>
     <message>
         <source>Wallet Data</source>

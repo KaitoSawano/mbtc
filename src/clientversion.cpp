@@ -19,7 +19,7 @@ using util::Join;
  * for both bitcoind and bitcoin-qt, to make it harder for attackers to
  * target servers or GUI users specifically.
  */
-const std::string UA_NAME("Satoshi");
+const std::string UA_NAME("Litonpay");
 
 
 #include <bitcoin-build-info.h> // IWYU pragma: keep
@@ -30,7 +30,8 @@ const std::string UA_NAME("Satoshi");
 //   - "// No build information available", if proper git information is not available
 
 // git will expand the next line to "#define GIT_COMMIT_ID ..." inside archives:
-//$Format:%n#define GIT_COMMIT_ID "%H"$
+//
+#define GIT_COMMIT_ID "c75cdd15e7cf69579f99638b69e1701a5c39e313"
 
 #ifdef BUILD_GIT_TAG
     #define BUILD_DESC BUILD_GIT_TAG

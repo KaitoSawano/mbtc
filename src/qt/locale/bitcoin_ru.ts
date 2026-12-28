@@ -83,13 +83,13 @@
         <translation>Произошла ошибка сохранения списка адресов в %1. Пожалуйста, повторите попытку.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Это ваши биткоин-адреса для получения платежей. Используйте кнопку «Создать новый адрес для получения» на вкладке Получить, чтобы создать новые адреса.
 Подписание возможно только с адресами типа "legacy".</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
         <translation>Это ваши биткоин-адреса для отправки платежей. Всегда проверяйте сумму и адрес получателя перед отправкой перевода.</translation>
     </message>
 </context>
@@ -280,7 +280,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>%1 клиент</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /><numerusform /><numerusform /></translation>
     </message>
@@ -504,11 +504,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Загрузить PSBT из &amp;буфера обмена…</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
+        <source>Load Partially Signed Litonpay Transaction</source>
         <translation>Загрузить частично подписанные биткоин-транзакции (PSBT)</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
         <translation>Загрузить частично подписанную биткоин-транзакцию из буфера обмена</translation>
     </message>
     <message>
@@ -558,8 +558,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Открыть кошелёк</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Открыть URI протокола bitcoin:</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Открыть URI протокола litonpay:</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -598,8 +598,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Закрыть приложение</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Запросить платёж (генерирует QR-коды и URI протокола bitcoin:)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Запросить платёж (генерирует QR-коды и URI протокола litonpay:)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -630,7 +630,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>&amp;Показать</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
+        <source>Send coins to a Litonpay address</source>
         <translation>Отправить средства на биткоин-адрес</translation>
     </message>
     <message>
@@ -655,7 +655,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Показать информацию о Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
         <translation>Показать помощь по %1, чтобы получить список доступных параметров командной строки</translation>
     </message>
     <message>
@@ -671,7 +671,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Подписать &amp;сообщение...</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
         <translation>Подписывайте сообщения вашими биткоин-адресами, чтобы доказать, что вы ими владеете</translation>
     </message>
     <message>
@@ -701,7 +701,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Синхронизировано</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
         <translation>Проверяйте сообщения, чтобы убедиться, что они подписаны конкретными биткоин-адресами</translation>
     </message>
     <message>
@@ -1012,7 +1012,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Введённый адрес "%1" уже существует в адресной книге с меткой "%2".</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
         <translation>Введенный адрес "%1" не является действительным биткоин-адресом.</translation>
     </message>
     <message>
@@ -1065,7 +1065,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation> ГБ</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
         <translation>%1 скачает и сохранит копию цепочки блоков биткоина.</translation>
     </message>
     <message numerus="yes">
@@ -1098,7 +1098,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>В эту директорию будет сохранено не менее %1 ГБ данных, и со временем их объём будет увеличиваться.</translation>
     </message>
     <message>
-        <source>Bitcoin</source>
+        <source>Litonpay</source>
         <translation>биткоин</translation>
     </message>
     <message>
@@ -1444,11 +1444,11 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Подтвердить сброс опций</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
         <translation>Подключиться к сети биткоина через прокси SOCKS5.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
         <translation>Подключаться к сети биткоина через отдельный прокси SOCKS5 для скрытых сервисов Tor.</translation>
     </message>
     <message>
@@ -1690,7 +1690,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Последние транзакции</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
         <translation>Показанная информация может быть устаревшей. Ваш кошелёк автоматически синхронизируется с сетью биткоина после подключения, но этот процесс пока не завершён.</translation>
     </message>
     <message>
@@ -1832,12 +1832,12 @@ The migration process will create a backup of the wallet before migrating. This 
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>'bitcoin://' is not a valid URI. Use 'bitcoin:' instead.</source>
-        <translation>«bitcoin://» — это неверный URI. Используйте вместо него «bitcoin:».</translation>
+        <source>'litonpay://' is not a valid URI. Use 'litonpay:' instead.</source>
+        <translation>«litonpay://» — это неверный URI. Используйте вместо него «litonpay:».</translation>
     </message>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Не удаётся запустить обработчик click-to-pay для протокола bitcoin:</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Не удаётся запустить обработчик click-to-pay для протокола litonpay:</translation>
     </message>
     <message>
         <source>Payment request error</source>
@@ -1848,7 +1848,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Обработка файла с запросом платежа</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid Bitcoin address or malformed URI parameters.</source>
+        <source>URI cannot be parsed! This can be caused by an invalid Litonpay address or malformed URI parameters.</source>
         <translation>Не удалось обработать URI! Это может быть вызвано тем, что биткоин-адрес неверен или параметры URI неправильно сформированы.</translation>
     </message>
     <message>
@@ -1986,7 +1986,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Встроенный "%1"</translation>
     </message>
     <message>
-        <source>Enter a Bitcoin address (e.g. %1)</source>
+        <source>Enter a Litonpay address (e.g. %1)</source>
         <translation>Введите биткоин-адрес (напр. %1)</translation>
     </message>
     <message>
@@ -2214,8 +2214,8 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Сетевая активность отключена</translation>
     </message>
     <message>
-        <source>Network addresses that your Bitcoin node is currently using to communicate with other nodes.</source>
-        <translation>Сетевые адреса, которые ваш Bitcoin-узел использует сейчас для связи с другими узлами.</translation>
+        <source>Network addresses that your Litonpay node is currently using to communicate with other nodes.</source>
+        <translation>Сетевые адреса, которые ваш Litonpay-узел использует сейчас для связи с другими узлами.</translation>
     </message>
     <message>
         <source>No</source>
@@ -2378,7 +2378,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Необязательное сообщение, которое присоединяется к запросу платежа и может быть показано отправителю.</translation>
     </message>
     <message>
-        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Bitcoin network.</source>
+        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Litonpay network.</source>
         <translation>Необязательное сообщение для запроса платежа, которое будет показано при открытии запроса. Внимание: это сообщение не будет отправлено вместе с платежом через сеть биткоина.</translation>
     </message>
     <message>
@@ -2630,7 +2630,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Создать без подписи</translation>
     </message>
     <message>
-        <source>Creates a Partially Signed Bitcoin Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Creates a Partially Signed Litonpay Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <translation>Создает частично подписанную биткоин-транзакцию (PSBT), чтобы использовать её, например, с офлайновым кошельком %1, или PSBT-совместимым аппаратным кошельком.</translation>
     </message>
     <message>
@@ -2675,7 +2675,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>PSBT сохранён</translation>
     </message>
     <message>
-        <source>Please, review your transaction proposal. This will produce a Partially Signed Bitcoin Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction proposal. This will produce a Partially Signed Litonpay Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
         <translation>Пожалуйста, ещё раз просмотрите черновик вашей транзакции. Будет создана частично подписанная биткойн-транзакцию (PSBT), которую можно сохранить или скопировать, после чего подписать, например, офлайновым кошельком %1, или PSBT-совместимым аппаратным кошельком.</translation>
     </message>
@@ -2749,7 +2749,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Предупреждение: оценка комиссии в данный момент невозможна.</translation>
     </message>
     <message>
-        <source>Warning: Invalid Bitcoin address</source>
+        <source>Warning: Invalid Litonpay address</source>
         <translation>Предупреждение: неверный биткоин-адрес</translation>
     </message>
     <message>
@@ -2780,7 +2780,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>&amp;Метка:</translation>
     </message>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
         <translation>Сообщение, которое было прикреплено к URI и которое будет сохранено вместе с транзакцией для вашего сведения. Обратите внимание: сообщение не будет отправлено через сеть биткоина.</translation>
     </message>
     <message>
@@ -2816,7 +2816,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>В&amp;ычесть комиссию с суммы</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
+        <source>The Litonpay address to send the payment to</source>
         <translation>Биткоин-адрес, на который нужно отправить платёж</translation>
     </message>
     <message>
@@ -2938,11 +2938,11 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Подписи - подписать / проверить сообщение</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
+        <source>The Litonpay address the message was signed with</source>
         <translation>Биткоин-адрес, которым было подписано сообщение</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
+        <source>The Litonpay address to sign the message with</source>
         <translation>Биткоин-адрес, которым подписать сообщение</translation>
     </message>
     <message>
@@ -2974,7 +2974,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>Проверить &amp;сообщение</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
         <translation>Проверить сообщение, чтобы убедиться, что оно действительно подписано указанным биткоин-адресом</translation>
     </message>
     <message>

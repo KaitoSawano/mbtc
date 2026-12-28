@@ -88,13 +88,13 @@
         <translation>儲存地址列表到 %1 時發生錯誤。請再試一次。</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>你将使用以下的地址接受付款。按在收款选项卡中 “产生新收款地址” 按钮来生成新地址。
 签名只能使用“传统”类型的地址。</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
         <translation>这些是你的比特币支付地址。在发送之前，一定要核对金额和接收地址。</translation>
     </message>
 </context>
@@ -285,7 +285,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>%1 客户端</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /></translation>
     </message>
@@ -530,8 +530,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>打开钱包</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>打开bitcoin:开头的URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>打开litonpay:开头的URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -566,7 +566,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>退出应用</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
         <translation>请求支付(生成二维码和比特币链接)</translation>
     </message>
     <message>
@@ -598,7 +598,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>显示(&amp;H)</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
+        <source>Send coins to a Litonpay address</source>
         <translation>发送比特币到一个比特币地址</translation>
     </message>
     <message>
@@ -618,8 +618,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>显示关于 Qt 的信息</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>显示%1帮助消息以获得可能包含Bitcoin命令行选项的列表</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>显示%1帮助消息以获得可能包含Litonpay命令行选项的列表</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -648,7 +648,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>最新的</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
         <translation>验证消息，确保它们是用指定的比特币地址签名的</translation>
     </message>
     <message>
@@ -926,7 +926,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>输入的地址“%1”在标签为“%2”的地址簿中已存在</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
         <translation>输入的地址"%1"不是有效的比特币地址。</translation>
     </message>
     <message>
@@ -992,7 +992,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation type="unfinished"><numerusform /></translation>
     </message>
     <message>
-        <source>Bitcoin</source>
+        <source>Litonpay</source>
         <translation>比特币</translation>
     </message>
     <message>
@@ -1200,7 +1200,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <translation>&amp;窗口</translation>
     </message>
     <message>
-        <source>Automatically open the Bitcoin client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
+        <source>Automatically open the Litonpay client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
         <translation>自动在路由器上打开比特币客户端端口。仅当您的路由器支持PCP或NAT-PMP并且已启用时才有效。外部端口可能是随机的。</translation>
     </message>
     <message>
@@ -1647,7 +1647,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <translation>本地地址</translation>
     </message>
     <message>
-        <source>Network addresses that your Bitcoin node is currently using to communicate with other nodes.</source>
+        <source>Network addresses that your Litonpay node is currently using to communicate with other nodes.</source>
         <translation>您的比特币节点正在使用网络地址与其他节点联系。</translation>
     </message>
     <message>
@@ -2035,7 +2035,7 @@ For more information on using this console, type %6.
         <translation>请检查您的交易。</translation>
     </message>
     <message>
-        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Bitcoin Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Litonpay Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
         <translation>请务必仔细检查您的交易。你可以创建并发送这笔交易；也可以创建一个“部分签名比特币交易(PSBT)”，它可以被保存下来或被复制出去，然后就可以对它进行签名，比如用离线%1钱包，或是用兼容PSBT的硬件钱包。</translation>
     </message>
@@ -2115,7 +2115,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <translation>&amp;标签：</translation>
     </message>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
         <translation>附在比特币上的消息:URI将与交易一起存储，供参考。注意：此信息不会通过比特币网络发送。</translation>
     </message>
     <message>
@@ -2127,7 +2127,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <translation>输入此地址的标签，将其添加到使用的地址列表中</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
+        <source>The Litonpay address to send the payment to</source>
         <translation>支付到的比特币地址</translation>
     </message>
     <message>

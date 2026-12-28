@@ -96,14 +96,14 @@
         <translation>Houbo un erro tentando gardar a lista de enderezos en %1. Por favor proba de novo.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Estes son os teus enderezos de Bitcoin para recibir pagamentos. Emprega o botón 'Crear novo enderezo para recibir pagamentos' na solapa de recibir para crear novos enderezos.
+        <translation>Estes son os teus enderezos de Litonpay para recibir pagamentos. Emprega o botón 'Crear novo enderezo para recibir pagamentos' na solapa de recibir para crear novos enderezos.
 Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Estes son os teus enderezos de Bitcoin para enviar pagamentos. Asegurate sempre de comprobar a cantidade e maila dirección antes de enviar moedas.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Estes son os teus enderezos de Litonpay para enviar pagamentos. Asegurate sempre de comprobar a cantidade e maila dirección antes de enviar moedas.</translation>
     </message>
 </context>
 <context>
@@ -297,7 +297,7 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
         <translation>%1 cliente</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /></translation>
     </message>
@@ -507,8 +507,8 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
         <translation>Abrir carteira</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Abre una URI de Bitcoin</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Abre una URI de Litonpay</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -543,12 +543,12 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
         <translation>Saír da aplicación</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
         <translation>Solicita pagamentos (xera un código QR e bitcoin : URIs)</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Envía moedas a un enderezo de Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Envía moedas a un enderezo de Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -567,8 +567,8 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
         <translation>Mostra información acerca de Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Mostra a %1 mensaxe de axuda para obter unha lista cas posibles opcións de línea de comando de Bitcoin </translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Mostra a %1 mensaxe de axuda para obter unha lista cas posibles opcións de línea de comando de Litonpay </translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -583,8 +583,8 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
         <translation>Asinar &amp;mensaxe…</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Asina mensaxes cos teus enderezos de Bitcoin para probar que che pertencen</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Asina mensaxes cos teus enderezos de Litonpay para probar que che pertencen</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -613,8 +613,8 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
         <translation>Actualizado</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Verifica mensaxes para asegurar que foron asinados cos enderezos de Bitcoin especificados</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Verifica mensaxes para asegurar que foron asinados cos enderezos de Litonpay especificados</translation>
     </message>
     <message>
         <source>Wallet Name</source>
@@ -857,8 +857,8 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
         <translation>O enderezo introducido "%1" xa existe na axenda de enderezos ca etiqueta "%2".</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>O enderezo introducido "%1" non é un enderezo de Bitcoin válido.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>O enderezo introducido "%1" non é un enderezo de Litonpay válido.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>

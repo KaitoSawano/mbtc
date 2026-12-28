@@ -92,14 +92,14 @@
         <translation>Bandant išsaugoti adresų sąrašą - įvyko klaida keliant į %1. Prašome bandyti dar kartą.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Tai jūsų Bitcoin mokėjimų gavimo adresai. Naudokite 'Sukurti naują gavimo adresą' mygtuką gavimų skirtuke kad sukurtumėte naujus adresus.
+        <translation>Tai jūsų Litonpay mokėjimų gavimo adresai. Naudokite 'Sukurti naują gavimo adresą' mygtuką gavimų skirtuke kad sukurtumėte naujus adresus.
 Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Tai yra jūsų Bitcoin adresai išeinantiems mokėjimams. Visada pasitikrinkite sumą ir gavėjo adresą prieš siunčiant lėšas.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Tai yra jūsų Litonpay adresai išeinantiems mokėjimams. Visada pasitikrinkite sumą ir gavėjo adresą prieš siunčiant lėšas.</translation>
     </message>
 </context>
 <context>
@@ -261,7 +261,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>%1 klientas</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /><numerusform /><numerusform /></translation>
     </message>
@@ -424,12 +424,12 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Paskutinis gautas blokas buvo sukurtas prieš %1.</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Užkraukite dalinai pasirašytą Bitcoin transakciją</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Užkraukite dalinai pasirašytą Litonpay transakciją</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Užkraukite dalinai pasirašytas Bitcoin transakcijas iš iškarpinės...</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Užkraukite dalinai pasirašytas Litonpay transakcijas iš iškarpinės...</translation>
     </message>
     <message>
         <source>Main Window</source>
@@ -481,12 +481,12 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Išjungti programą</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Reikalauti mokėjimų (sukuria QR kodus ir bitcoin: URI)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Reikalauti mokėjimų (sukuria QR kodus ir litonpay: URI)</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Siųsti monetas Bitcoin adresui</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Siųsti monetas Litonpay adresui</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -505,8 +505,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Rodyti informaciją apie Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Rodyti %1 pagalbos žinutę su Bitcoin pasirinkimo komandomis</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Rodyti %1 pagalbos žinutę su Litonpay pasirinkimo komandomis</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -517,8 +517,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Rodyti sąrašą panaudotų siuntimo adresų ir žymių</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Pasirašydami žinutes su savo Bitcoin adresais įrodysite jog esate jų savininkas</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Pasirašydami žinutes su savo Litonpay adresais įrodysite jog esate jų savininkas</translation>
     </message>
     <message>
         <source>Tabs toolbar</source>
@@ -539,8 +539,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Atnaujinta</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Patikrinkite žinutę, jog įsitikintumėte, kad ją pasirašė nurodytas Bitcoin adresas</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Patikrinkite žinutę, jog įsitikintumėte, kad ją pasirašė nurodytas Litonpay adresas</translation>
     </message>
     <message>
         <source>Wallet Name</source>
@@ -796,8 +796,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Įvestas adresas „%1“ jau yra adresų knygoje su etikete „%2“.</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Įvestas adresas „%1“ nėra galiojantis Bitcoin adresas.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Įvestas adresas „%1“ nėra galiojantis Litonpay adresas.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>
@@ -849,8 +849,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>GB</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>%1 bus atsisiųsta ir išsaugota Bitcoin blokų grandinės kopiją.</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>%1 bus atsisiųsta ir išsaugota Litonpay blokų grandinės kopiją.</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1093,8 +1093,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Patvirtinti nustatymų atstatymą</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Prisijunkite prie „Bitcoin“ tinklo per SOCKS5 proxy.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Prisijunkite prie „Litonpay“ tinklo per SOCKS5 proxy.</translation>
     </message>
     <message>
         <source>Enable coin &amp;control features</source>
@@ -1249,8 +1249,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Naujausi sandoriai</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Rodoma informacija gali būti pasenusi. Piniginė automatiškai sinchronizuojasi su „Bitcoin“ tinklu po ryšio užmezgimo, tačiau šis procesas dar nebaigtas.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Rodoma informacija gali būti pasenusi. Piniginė automatiškai sinchronizuojasi su „Litonpay“ tinklu po ryšio užmezgimo, tačiau šis procesas dar nebaigtas.</translation>
     </message>
     <message>
         <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
@@ -1303,12 +1303,12 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>'bitcoin://' is not a valid URI. Use 'bitcoin:' instead.</source>
-        <translation>„bitcoin: //“ nėra galiojantis URI. Vietoj to naudokite „bitcoin:“.</translation>
+        <source>'litonpay://' is not a valid URI. Use 'litonpay:' instead.</source>
+        <translation>„litonpay: //“ nėra galiojantis URI. Vietoj to naudokite „litonpay:“.</translation>
     </message>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Negalima paleisti bitcoin: paspauskite sumokėti tvarkytojui</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Negalima paleisti litonpay: paspauskite sumokėti tvarkytojui</translation>
     </message>
     <message>
         <source>Payment request error</source>
@@ -1319,8 +1319,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Mokėjimo užklausos failų tvarkymas</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid Bitcoin address or malformed URI parameters.</source>
-        <translation>URI negalima perskaityti! Tai gali sukelti negaliojantys „Bitcoin“ adresas arba netinkami URI parametrai.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid Litonpay address or malformed URI parameters.</source>
+        <translation>URI negalima perskaityti! Tai gali sukelti negaliojantys „Litonpay“ adresas arba netinkami URI parametrai.</translation>
     </message>
     <message>
         <source>URI handling</source>
@@ -1414,8 +1414,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Suma</translation>
     </message>
     <message>
-        <source>Enter a Bitcoin address (e.g. %1)</source>
-        <translation>Įveskite Bitcoin adresą (pvz., %1)</translation>
+        <source>Enter a Litonpay address (e.g. %1)</source>
+        <translation>Įveskite Litonpay adresą (pvz., %1)</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -1763,8 +1763,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Nebūtina etiketė, skirta susieti su nauju priimančiu adresu.</translation>
     </message>
     <message>
-        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Bitcoin network.</source>
-        <translation>Neprivalomas pranešimas, pridedamas prie mokėjimo prašymo, kuris bus rodomas atidarius užklausą. Pastaba: pranešimas nebus išsiųstas su mokėjimu per „Bitcoin“ tinklą.</translation>
+        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Litonpay network.</source>
+        <translation>Neprivalomas pranešimas, pridedamas prie mokėjimo prašymo, kuris bus rodomas atidarius užklausą. Pastaba: pranešimas nebus išsiųstas su mokėjimu per „Litonpay“ tinklą.</translation>
     </message>
     <message>
         <source>Clear</source>
@@ -2077,8 +2077,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Įspėjimas: šiuo metu neįmanoma apskaičiuoti mokesčio.</translation>
     </message>
     <message>
-        <source>Warning: Invalid Bitcoin address</source>
-        <translation>Įspėjimas: neteisingas Bitcoin adresas</translation>
+        <source>Warning: Invalid Litonpay address</source>
+        <translation>Įspėjimas: neteisingas Litonpay adresas</translation>
     </message>
     <message>
         <source>Warning: Unknown change address</source>
@@ -2108,8 +2108,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Ž&amp;ymė:</translation>
     </message>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
-        <translation>Pranešimas, kuris buvo pridėtas prie bitcoin: URI, kuris bus saugomas kartu su sandoriu jūsų nuoroda. Pastaba: šis pranešimas nebus išsiųstas per „Bitcoin“ tinklą.</translation>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
+        <translation>Pranešimas, kuris buvo pridėtas prie litonpay: URI, kuris bus saugomas kartu su sandoriu jūsų nuoroda. Pastaba: šis pranešimas nebus išsiųstas per „Litonpay“ tinklą.</translation>
     </message>
     <message>
         <source>A&amp;mount:</source>
@@ -2144,8 +2144,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>A&amp;timkite mokestį iš sumos</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
-        <translation>Bitcoin adresas, į kurį siunčiamas mokėjimas</translation>
+        <source>The Litonpay address to send the payment to</source>
+        <translation>Litonpay adresas, į kurį siunčiamas mokėjimas</translation>
     </message>
     <message>
         <source>The fee will be deducted from the amount being sent. The recipient will receive less bitcoins than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
@@ -2253,12 +2253,12 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>Parašai - Pasirašyti / Patvirtinti pranešimą</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
-        <translation>Bitcoin adresas, kuriuo buvo pasirašytas pranešimas</translation>
+        <source>The Litonpay address the message was signed with</source>
+        <translation>Litonpay adresas, kuriuo buvo pasirašytas pranešimas</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
-        <translation>Bitcoin adresas, kuriuo bus pasirašytas pranešimas su</translation>
+        <source>The Litonpay address to sign the message with</source>
+        <translation>Litonpay adresas, kuriuo bus pasirašytas pranešimas su</translation>
     </message>
     <message>
         <source>The entered address is invalid.</source>
@@ -2277,8 +2277,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <translation>&amp;Patikrinti žinutę</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Patikrinkite žinutę, jog įsitikintumėte, kad ją pasirašė nurodytas Bitcoin adresas</translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Patikrinkite žinutę, jog įsitikintumėte, kad ją pasirašė nurodytas Litonpay adresas</translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>

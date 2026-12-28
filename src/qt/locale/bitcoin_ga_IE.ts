@@ -91,14 +91,14 @@
         <translation>Seoltaí á seoladh - %1</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Seo iad do sheoltaí Bitcoin chun glacadh le híocaíochtaí. Úsáid an cnaipe ‘Cruthaigh seoladh glactha nua’ sa cluaisín glactha chun seoltaí nua a chruthú.
+        <translation>Seo iad do sheoltaí Litonpay chun glacadh le híocaíochtaí. Úsáid an cnaipe ‘Cruthaigh seoladh glactha nua’ sa cluaisín glactha chun seoltaí nua a chruthú.
 Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Seo iad do sheoltaí Bitcoin chun íocaíochtaí a sheoladh. Seiceáil i gcónaí an méid agus an seoladh glactha sula seoltar boinn.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Seo iad do sheoltaí Litonpay chun íocaíochtaí a sheoladh. Seiceáil i gcónaí an méid agus an seoladh glactha sula seoltar boinn.</translation>
     </message>
 </context>
 <context>
@@ -292,9 +292,9 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <translation>%1 cliaint</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
-        <translation><numerusform>%n nasc gníomhach le líonra Bitcoin.</numerusform><numerusform>%n naisc gníomhach le líonra Bitcoin.</numerusform><numerusform>%n naisc gníomhach le líonra Bitcoin.</numerusform><numerusform>%n naisc gníomhach le líonra Bitcoin.</numerusform><numerusform>%n naisc gníomhach le líonra Bitcoin.</numerusform></translation>
+        <translation><numerusform>%n nasc gníomhach le líonra Litonpay.</numerusform><numerusform>%n naisc gníomhach le líonra Litonpay.</numerusform><numerusform>%n naisc gníomhach le líonra Litonpay.</numerusform><numerusform>%n naisc gníomhach le líonra Litonpay.</numerusform><numerusform>%n naisc gníomhach le líonra Litonpay.</numerusform></translation>
     </message>
     <message>
         <source>&amp;About %1</source>
@@ -536,12 +536,12 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <translation>Luchtaigh PSBT ón &amp;gearrthaisce…</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Lódáil Idirbheart Bitcoin Sínithe go Páirteach</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Lódáil Idirbheart Litonpay Sínithe go Páirteach</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Lódáil Idirbheart Bitcoin Sínithe go Páirteach ón gearrthaisce</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Lódáil Idirbheart Litonpay Sínithe go Páirteach ón gearrthaisce</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -586,8 +586,8 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <translation>Oscail Sparán</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Oscail bitcoin: URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Oscail litonpay: URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -626,8 +626,8 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <translation>Scoir feidhm</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Iarr íocaíochtaí (gineann cóid QR agus bitcoin: URIs)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Iarr íocaíochtaí (gineann cóid QR agus litonpay: URIs)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -666,8 +666,8 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <translation>Sábháil Easpórtáil Sparán Faire-Amháin</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Seol boinn chuig seoladh Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Seol boinn chuig seoladh Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -687,8 +687,8 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <translation>Taispeáin faisnéis faoi Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Taispeáin an %1 teachtaireacht chabhrach chun liosta a fháil de roghanna Bitcoin líne na n-orduithe féideartha</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Taispeáin an %1 teachtaireacht chabhrach chun liosta a fháil de roghanna Litonpay líne na n-orduithe féideartha</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -703,8 +703,8 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <translation>Sínigh &amp;teachtaireacht…</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Sínigh teachtaireachtaí le do sheoltaí Bitcoin chun a chruthú gur leat iad</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Sínigh teachtaireachtaí le do sheoltaí Litonpay chun a chruthú gur leat iad</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -737,8 +737,8 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <translation>Suas chun dáta</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Teachtaireachtaí a fhíorú lena chinntiú go raibh siad sínithe le seoltaí sainithe Bitcoin</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Teachtaireachtaí a fhíorú lena chinntiú go raibh siad sínithe le seoltaí sainithe Litonpay</translation>
     </message>
     <message>
         <source>Wallet Data</source>
@@ -1109,8 +1109,8 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
 <context>
     <name>Intro</name>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>Íoslódáileafar %1 and stórálfaidh cóip de bhlocshlabhra Bitcoin.</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>Íoslódáileafar %1 and stórálfaidh cóip de bhlocshlabhra Litonpay.</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1471,8 +1471,8 @@ Cruthófar cúltaca den sparán le linn an phróisis imirce sula ndéantar an t-
         <translation>Ceadai&amp;gh naisc isteach</translation>
     </message>
     <message>
-        <source>Automatically open the Bitcoin client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>Oscail port chliant Bitcoin go huathoibríoch ar an ródaire. Ní oibríonn sé seo ach amháin má thacaíonn do ródaire le PCP nó NAT-PMP agus go bhfuil sé cumasaithe. D'fhéadfadh an port seachtrach a bheith randamach.</translation>
+        <source>Automatically open the Litonpay client port on the router. This only works when your router supports PCP or NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>Oscail port chliant Litonpay go huathoibríoch ar an ródaire. Ní oibríonn sé seo ach amháin má thacaíonn do ródaire le PCP nó NAT-PMP agus go bhfuil sé cumasaithe. D'fhéadfadh an port seachtrach a bheith randamach.</translation>
     </message>
     <message>
         <source>Automatically start %1 after logging in to the system.</source>
@@ -1512,12 +1512,12 @@ Cruthófar cúltaca den sparán le linn an phróisis imirce sula ndéantar an t-
         <translation>Deimhnigh athshocrú roghanna</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Ceangail leis an líonra Bitcoin trí sheachfhreastalaí SOCKS5.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Ceangail leis an líonra Litonpay trí sheachfhreastalaí SOCKS5.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
-        <translation>Ceangail le líonra Bitcoin trí seachfhreastalaí SOCKS5 ar leith do sheirbhísí Tor oinniún.</translation>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <translation>Ceangail le líonra Litonpay trí seachfhreastalaí SOCKS5 ar leith do sheirbhísí Tor oinniún.</translation>
     </message>
     <message>
         <source>Continue</source>
@@ -1768,8 +1768,8 @@ Cruthófar cúltaca den sparán le linn an phróisis imirce sula ndéantar an t-
         <translation>Idirbhearta le déanaí</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Féadfaidh an fhaisnéis a thaispeántar a bheith as dáta. Déanann do sparán sioncrónú go huathoibríoch leis an líonra Bitcoin tar éis nasc a bhunú, ach níl an próiseas seo críochnaithe fós.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Féadfaidh an fhaisnéis a thaispeántar a bheith as dáta. Déanann do sparán sioncrónú go huathoibríoch leis an líonra Litonpay tar éis nasc a bhunú, ach níl an próiseas seo críochnaithe fós.</translation>
     </message>
     <message>
         <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
@@ -1927,8 +1927,8 @@ Cruthófar cúltaca den sparán le linn an phróisis imirce sula ndéantar an t-
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>'bitcoin://' is not a valid URI. Use 'bitcoin:' instead.</source>
-        <translation>Ní URI bailí é 'bitcoin://'. Úsáid 'bitcoin:' ina ionad.</translation>
+        <source>'litonpay://' is not a valid URI. Use 'litonpay:' instead.</source>
+        <translation>Ní URI bailí é 'litonpay://'. Úsáid 'litonpay:' ina ionad.</translation>
     </message>
     <message>
         <source>Cannot process payment request because BIP70 is not supported.
@@ -1939,7 +1939,7 @@ De bharr lochtanna slándála forleathan in BIP70, moltar go láidir neamhaird a
 Má tá an earráid seo á fáil agat ba cheart duit iarraidh ar an díoltóir URI atá comhoiriúnach le BIP21 a sholáthar.</translation>
     </message>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
+        <source>Cannot start litonpay: click-to-pay handler</source>
         <translation>Ní féidir bitcoin a thosú: láimhseálaí cliceáil-chun-íoc</translation>
     </message>
     <message>
@@ -1951,8 +1951,8 @@ Má tá an earráid seo á fáil agat ba cheart duit iarraidh ar an díoltóir U
         <translation>Iarratas ar íocaíocht láimhseáil comhad</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid Bitcoin address or malformed URI parameters.</source>
-        <translation>Ní féidir URI a pharsáil! Is féidir le seoladh neamhbhailí Bitcoin nó paraiméadair URI drochfhoirmithe a bheith mar an chúis.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid Litonpay address or malformed URI parameters.</source>
+        <translation>Ní féidir URI a pharsáil! Is féidir le seoladh neamhbhailí Litonpay nó paraiméadair URI drochfhoirmithe a bheith mar an chúis.</translation>
     </message>
     <message>
         <source>URI handling</source>
@@ -2100,8 +2100,8 @@ Má tá an earráid seo á fáil agat ba cheart duit iarraidh ar an díoltóir U
         <translation>Leabaithe "%1"</translation>
     </message>
     <message>
-        <source>Enter a Bitcoin address (e.g. %1)</source>
-        <translation>Iontráil seoladh Bitcoin (m.sh.%1)</translation>
+        <source>Enter a Litonpay address (e.g. %1)</source>
+        <translation>Iontráil seoladh Litonpay (m.sh.%1)</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -2443,8 +2443,8 @@ Má tá an earráid seo á fáil agat ba cheart duit iarraidh ar an díoltóir U
         <translation>Gníomhaíocht líonra díchumasaithe</translation>
     </message>
     <message>
-        <source>Network addresses that your Bitcoin node is currently using to communicate with other nodes.</source>
-        <translation>Seoltaí líonra go bhfuil do nód Bitcoin úsáid faoi láthair chun cumarsáid a dhéanamh le nóid eile.</translation>
+        <source>Network addresses that your Litonpay node is currently using to communicate with other nodes.</source>
+        <translation>Seoltaí líonra go bhfuil do nód Litonpay úsáid faoi láthair chun cumarsáid a dhéanamh le nóid eile.</translation>
     </message>
     <message>
         <source>Never</source>
@@ -2731,8 +2731,8 @@ Chun tuilleadh eolais a fháil faoin gconsól seo a úsáid, clóscríobh %6.
         <translation>Teachtaireacht roghnach atá ceangailte leis an iarratas ar íocaíocht agus a fhéadfar a thaispeáint don seoltóir.</translation>
     </message>
     <message>
-        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Bitcoin network.</source>
-        <translation>Teachtaireacht roghnach le ceangal leis an iarratas íocaíocht, a thaispeánfar nuair a osclaítear an iarraidh. Nóta: Ní sheolfar an teachtaireacht leis an íocaíocht thar líonra Bitcoin.</translation>
+        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Litonpay network.</source>
+        <translation>Teachtaireacht roghnach le ceangal leis an iarratas íocaíocht, a thaispeánfar nuair a osclaítear an iarraidh. Nóta: Ní sheolfar an teachtaireacht leis an íocaíocht thar líonra Litonpay.</translation>
     </message>
     <message>
         <source>Base58 (Legacy)</source>
@@ -3052,8 +3052,8 @@ Chun tuilleadh eolais a fháil faoin gconsól seo a úsáid, clóscríobh %6.
         <translation>Cruthaigh Gan Sín</translation>
     </message>
     <message>
-        <source>Creates a Partially Signed Bitcoin Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-        <translation>Cruthaíonn Idirbheart Bitcoin Sínithe go Páirteach (IBSP) le húsáid le e.g. sparán as líne %1, nó sparán crua-earraí atá comhoiriúnach le IBSP.</translation>
+        <source>Creates a Partially Signed Litonpay Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <translation>Cruthaíonn Idirbheart Litonpay Sínithe go Páirteach (IBSP) le húsáid le e.g. sparán as líne %1, nó sparán crua-earraí atá comhoiriúnach le IBSP.</translation>
     </message>
     <message>
         <source>Custom change address</source>
@@ -3129,9 +3129,9 @@ Chun tuilleadh eolais a fháil faoin gconsól seo a úsáid, clóscríobh %6.
         <translation>Idirbheart Páirt-Sínithe (Dénártha)</translation>
     </message>
     <message>
-        <source>Please, review your transaction proposal. This will produce a Partially Signed Bitcoin Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction proposal. This will produce a Partially Signed Litonpay Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-        <translation>Le do thoil, déan athbhreithniú ar do thogra idirbhirt. Tabharfaidh sé seo Idirbheart Bitcoin Sínithe go Páirteach (IBSP) ar féidir leat a shábháil nó a chóipeáil agus a shíniú ansin le m.sh. sparán as líne %1, nó sparán crua-earraí atá comhoiriúnach le IBSP.</translation>
+        <translation>Le do thoil, déan athbhreithniú ar do thogra idirbhirt. Tabharfaidh sé seo Idirbheart Litonpay Sínithe go Páirteach (IBSP) ar féidir leat a shábháil nó a chóipeáil agus a shíniú ansin le m.sh. sparán as líne %1, nó sparán crua-earraí atá comhoiriúnach le IBSP.</translation>
     </message>
     <message>
         <source>Please, review your transaction.</source>
@@ -3139,9 +3139,9 @@ Chun tuilleadh eolais a fháil faoin gconsól seo a úsáid, clóscríobh %6.
         <translation>Le do thoil, déan athbhreithniú ar d’idirbheart.</translation>
     </message>
     <message>
-        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Bitcoin Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Litonpay Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
         <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-        <translation>Le do thoil, athbhreithnigh d'idirbheart. Is féidir leat an t-idirbheart seo a chruthú agus a sheoladh nó Idirbheart Bitcoin Páirt-Sínithe (PSBT) a chruthú, ar féidir leat a shábháil nó a chóipeáil agus a shíniú ansin le, m.sh., sparán %1 as líne, nó sparán crua-earraí PSBT-comhoiriúnach.</translation>
+        <translation>Le do thoil, athbhreithnigh d'idirbheart. Is féidir leat an t-idirbheart seo a chruthú agus a sheoladh nó Idirbheart Litonpay Páirt-Sínithe (PSBT) a chruthú, ar féidir leat a shábháil nó a chóipeáil agus a shíniú ansin le, m.sh., sparán %1 as líne, nó sparán crua-earraí PSBT-comhoiriúnach.</translation>
     </message>
     <message>
         <source>Quantity:</source>
@@ -3244,8 +3244,8 @@ Nóta: Ós rud é go ríomhtar an táille ar bhonn in aghaidh an bheart, ní tha
         <translation>Rabhadh: Ní féidir meastachán táillí a dhéanamh faoi láthair.</translation>
     </message>
     <message>
-        <source>Warning: Invalid Bitcoin address</source>
-        <translation>Rabhadh: Seoladh neamhbhailí Bitcoin</translation>
+        <source>Warning: Invalid Litonpay address</source>
+        <translation>Rabhadh: Seoladh neamhbhailí Litonpay</translation>
     </message>
     <message>
         <source>Warning: Unknown change address</source>
@@ -3279,8 +3279,8 @@ Nóta: Ós rud é go ríomhtar an táille ar bhonn in aghaidh an bheart, ní tha
         <translation>&amp;Lipéad</translation>
     </message>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
-        <translation>Teachtaireacht a bhí ceangailte leis an bitcoin: URI a stórálfar leis an idirbheart le haghaidh do thagairt. Nóta: Ní sheolfar an teachtaireacht seo thar líonra Bitcoin.</translation>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
+        <translation>Teachtaireacht a bhí ceangailte leis an litonpay: URI a stórálfar leis an idirbheart le haghaidh do thagairt. Nóta: Ní sheolfar an teachtaireacht seo thar líonra Litonpay.</translation>
     </message>
     <message>
         <source>A&amp;mount:</source>
@@ -3315,8 +3315,8 @@ Nóta: Ós rud é go ríomhtar an táille ar bhonn in aghaidh an bheart, ní tha
         <translation>&amp;Dealaigh táille ón suim</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
-        <translation>Seoladh Bitcoin chun an íocaíocht a sheoladh chuig</translation>
+        <source>The Litonpay address to send the payment to</source>
+        <translation>Seoladh Litonpay chun an íocaíocht a sheoladh chuig</translation>
     </message>
     <message>
         <source>The amount to send in the selected unit</source>
@@ -3448,12 +3448,12 @@ Nóta: Ós rud é go ríomhtar an táille ar bhonn in aghaidh an bheart, ní tha
         <translation>Sínithe - Sínigh / Dearbhaigh Teachtaireacht</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
-        <translation>An seoladh Bitcoin a síníodh an teachtaireacht leis</translation>
+        <source>The Litonpay address the message was signed with</source>
+        <translation>An seoladh Litonpay a síníodh an teachtaireacht leis</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
-        <translation>An seoladh Bitcoin chun an teachtaireacht a shíniú le</translation>
+        <source>The Litonpay address to sign the message with</source>
+        <translation>An seoladh Litonpay chun an teachtaireacht a shíniú le</translation>
     </message>
     <message>
         <source>The entered address does not refer to a legacy (P2PKH) key. Message signing for SegWit and other non-P2PKH address types is not supported in this version of %1. Please check the address and try again.</source>
@@ -3484,8 +3484,8 @@ Nóta: Ós rud é go ríomhtar an táille ar bhonn in aghaidh an bheart, ní tha
         <translation>Fíoraigh &amp;Teachtaireacht</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Fíoraigh an teachtaireacht lena chinntiú go raibh sí sínithe leis an seoladh Bitcoin sainithe </translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Fíoraigh an teachtaireacht lena chinntiú go raibh sí sínithe leis an seoladh Litonpay sainithe </translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>

@@ -96,14 +96,14 @@
         <translation>A apărut o eroare la salvarea listei de adrese la %1. Vă rugăm să încercaţi din nou.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Acestea sunt adresele Bitcoin pentru primirea plăților. Folosiți butonul " Creați o nouă adresă de primire" din fila de primire pentru a crea noi adrese.
+        <translation>Acestea sunt adresele Litonpay pentru primirea plăților. Folosiți butonul " Creați o nouă adresă de primire" din fila de primire pentru a crea noi adrese.
 Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Acestea sunt adresele tale Bitcoin pentru efectuarea platilor. Intotdeauna verifica atent suma de plata si adresa beneficiarului inainte de a trimite monede.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Acestea sunt adresele tale Litonpay pentru efectuarea platilor. Intotdeauna verifica atent suma de plata si adresa beneficiarului inainte de a trimite monede.</translation>
     </message>
 </context>
 <context>
@@ -294,7 +294,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Client %1</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /><numerusform /></translation>
     </message>
@@ -522,12 +522,12 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Incarca PSBT din &amp;notite</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Încărcați Tranzacția Bitcoin Parțial Semnată</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Încărcați Tranzacția Litonpay Parțial Semnată</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Încărcați Tranzacția Bitcoin Parțial Semnată din clipboard</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Încărcați Tranzacția Litonpay Parțial Semnată din clipboard</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -576,8 +576,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Deschide portofel</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Deschidere bitcoin: o adresa URI sau o cerere de plată</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Deschidere litonpay: o adresa URI sau o cerere de plată</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -616,7 +616,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Închide aplicaţia</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
         <translation>Cereţi plăţi (generează coduri QR şi bitcoin-uri: URls)</translation>
     </message>
     <message>
@@ -639,8 +639,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>A&amp;rata</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Trimite monede către o adresă Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Trimite monede către o adresă Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -664,8 +664,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Arată informaţii despre Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Arată mesajul de ajutor %1 pentru a obţine o listă cu opţiunile posibile de linii de comandă Bitcoin</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Arată mesajul de ajutor %1 pentru a obţine o listă cu opţiunile posibile de linii de comandă Litonpay</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -680,8 +680,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Semnați și transmiteți un mesaj...</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Semnaţi mesaje cu adresa dvs. Bitcoin pentru a dovedi că vă aparţin</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Semnaţi mesaje cu adresa dvs. Litonpay pentru a dovedi că vă aparţin</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -710,8 +710,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Actualizat</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Verificaţi mesaje pentru a vă asigura că au fost semnate cu adresa Bitcoin specificată</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Verificaţi mesaje pentru a vă asigura că au fost semnate cu adresa Litonpay specificată</translation>
     </message>
     <message>
         <source>Wallet Data</source>
@@ -1008,8 +1008,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Adresa introdusa "%1" este deja in lista de adrese cu eticheta "%2"</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Adresa introdusă "%1" nu este o adresă Bitcoin validă.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Adresa introdusă "%1" nu este o adresă Litonpay validă.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>
@@ -1061,8 +1061,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>GB</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>%1 va descarca si stoca o copie a blockchainului Bitcoin</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>%1 va descarca si stoca o copie a blockchainului Litonpay</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1363,12 +1363,12 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Confirmă resetarea opţiunilor</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Conectare la reţeaua Bitcoin printr-un proxy SOCKS.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Conectare la reţeaua Litonpay printr-un proxy SOCKS.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
-        <translation>Conectați-vă la rețeaua Bitcoin printr-un proxy SOCKS5 separat pentru serviciile Tor onion.</translation>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <translation>Conectați-vă la rețeaua Litonpay printr-un proxy SOCKS5 separat pentru serviciile Tor onion.</translation>
     </message>
     <message>
         <source>Continue</source>
@@ -1540,8 +1540,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Tranzacţii recente</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Informaţiile afişate pot fi neactualizate. Portofelul dvs. se sincronizează automat cu reţeaua Bitcoin după ce o conexiune este stabilită, dar acest proces nu a fost finalizat încă.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Informaţiile afişate pot fi neactualizate. Portofelul dvs. se sincronizează automat cu reţeaua Litonpay după ce o conexiune este stabilită, dar acest proces nu a fost finalizat încă.</translation>
     </message>
     <message>
         <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
@@ -1647,12 +1647,12 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>'bitcoin://' is not a valid URI. Use 'bitcoin:' instead.</source>
-        <translation>'bitcoin://' nu este un URI valid. Folositi 'bitcoin:' in loc.</translation>
+        <source>'litonpay://' is not a valid URI. Use 'litonpay:' instead.</source>
+        <translation>'litonpay://' nu este un URI valid. Folositi 'litonpay:' in loc.</translation>
     </message>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Bitcoin nu poate porni: click-to-pay handler</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Litonpay nu poate porni: click-to-pay handler</translation>
     </message>
     <message>
         <source>Payment request error</source>
@@ -1663,8 +1663,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>Manipulare fişier cerere de plată</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid Bitcoin address or malformed URI parameters.</source>
-        <translation>URI nu poate fi analizat! Acest lucru poate fi cauzat de o adresă Bitcoin invalidă sau parametri URI deformaţi.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid Litonpay address or malformed URI parameters.</source>
+        <translation>URI nu poate fi analizat! Acest lucru poate fi cauzat de o adresă Litonpay invalidă sau parametri URI deformaţi.</translation>
     </message>
     <message>
         <source>URI handling</source>
@@ -1798,8 +1798,8 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <translation>„%1” încorporat</translation>
     </message>
     <message>
-        <source>Enter a Bitcoin address (e.g. %1)</source>
-        <translation>Introduceţi o adresă Bitcoin (de exemplu %1)</translation>
+        <source>Enter a Litonpay address (e.g. %1)</source>
+        <translation>Introduceţi o adresă Litonpay (de exemplu %1)</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -2211,8 +2211,8 @@ Pentru mai multe informații privind folosirea consolei, tastează %6.
         <translation>O etichetă opţională de asociat cu adresa de primire.</translation>
     </message>
     <message>
-        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Bitcoin network.</source>
-        <translation>Un mesaj opţional de ataşat la cererea de plată, care va fi afişat cînd cererea este deschisă. Notă: Acest mesaj nu va fi trimis cu plata către reţeaua Bitcoin.</translation>
+        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Litonpay network.</source>
+        <translation>Un mesaj opţional de ataşat la cererea de plată, care va fi afişat cînd cererea este deschisă. Notă: Acest mesaj nu va fi trimis cu plata către reţeaua Litonpay.</translation>
     </message>
     <message>
         <source>Clear</source>
@@ -2632,7 +2632,7 @@ Pentru mai multe informații privind folosirea consolei, tastează %6.
         <translation>Avertisment: Estimarea comisionului nu s-a putut efectua.</translation>
     </message>
     <message>
-        <source>Warning: Invalid Bitcoin address</source>
+        <source>Warning: Invalid Litonpay address</source>
         <translation>Atenţie: Adresa bitcoin nevalidă!</translation>
     </message>
     <message>
@@ -2659,8 +2659,8 @@ Pentru mai multe informații privind folosirea consolei, tastează %6.
         <translation>&amp;Etichetă:</translation>
     </message>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
-        <translation>un mesaj a fost ataşat la bitcoin: URI care va fi stocat cu tranzacţia pentru referinţa dvs. Notă: Acest mesaj nu va fi trimis către reţeaua bitcoin.</translation>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
+        <translation>un mesaj a fost ataşat la litonpay: URI care va fi stocat cu tranzacţia pentru referinţa dvs. Notă: Acest mesaj nu va fi trimis către reţeaua bitcoin.</translation>
     </message>
     <message>
         <source>A&amp;mount:</source>
@@ -2695,7 +2695,7 @@ Pentru mai multe informații privind folosirea consolei, tastează %6.
         <translation>S&amp;cade taxa din suma</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
+        <source>The Litonpay address to send the payment to</source>
         <translation>Adresa bitcoin către care se face plata</translation>
     </message>
     <message>
@@ -2820,11 +2820,11 @@ Pentru mai multe informații privind folosirea consolei, tastează %6.
         <translation>Semnaturi - Semnează/verifică un mesaj</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
-        <translation>Introduceţi o adresă Bitcoin</translation>
+        <source>The Litonpay address the message was signed with</source>
+        <translation>Introduceţi o adresă Litonpay</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
+        <source>The Litonpay address to sign the message with</source>
         <translation>Adresa cu care semnaţi mesajul</translation>
     </message>
     <message>
@@ -2852,8 +2852,8 @@ Pentru mai multe informații privind folosirea consolei, tastează %6.
         <translation>Verifică &amp;mesaj</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Verificaţi mesajul pentru a vă asigura că a fost semnat cu adresa Bitcoin specificată</translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Verificaţi mesajul pentru a vă asigura că a fost semnat cu adresa Litonpay specificată</translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>

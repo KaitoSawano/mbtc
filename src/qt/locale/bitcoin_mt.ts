@@ -96,14 +96,14 @@
         <translation>Kien hemm żball meta pruvajt issalva l-lista tal-indirizzi f'%1. Jekk jogħġbok erġa pprova.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Dawn huma l-indirizzi Bitcoin tiegħek biex tirċievi ħlasijiet. Uża l-buttuna 'Oħloq indirizz riċevitur ġdid' fit-tab tar-riċeviment biex toħloq indirizzi ġodda.
+        <translation>Dawn huma l-indirizzi Litonpay tiegħek biex tirċievi ħlasijiet. Uża l-buttuna 'Oħloq indirizz riċevitur ġdid' fit-tab tar-riċeviment biex toħloq indirizzi ġodda.
 L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Dawn huma l-indirizzi tal-Bitcoin tiegħek biex tibgħat il-ħlasijiet. Dejjem iċċekkja l-ammont u l-indirizz li tirċievi qabel ma tibgħat muniti.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Dawn huma l-indirizzi tal-Litonpay tiegħek biex tibgħat il-ħlasijiet. Dejjem iċċekkja l-ammont u l-indirizz li tirċievi qabel ma tibgħat muniti.</translation>
     </message>
 </context>
 <context>
@@ -293,7 +293,7 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>%1klijent</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /><numerusform /><numerusform /></translation>
     </message>
@@ -509,12 +509,12 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>Tagħbija PSBT minn &amp;clipboard...</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Tagħbija Transazzjoni Bitcoin iffirmata parzjalment</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Tagħbija Transazzjoni Litonpay iffirmata parzjalment</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Tagħbija Transazzjoni Bitcoin iffirmata parzjalment mill-clipboard</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Tagħbija Transazzjoni Litonpay iffirmata parzjalment mill-clipboard</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -563,8 +563,8 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>Iftaħ Kartiera</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Iftaħ bitcoin: URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Iftaħ litonpay: URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -603,8 +603,8 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>Nieqaf applikazzjoni</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Itlob ħlasijiet (jiġġenera kodiċijiet QR u bitcoin: URIs)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Itlob ħlasijiet (jiġġenera kodiċijiet QR u litonpay: URIs)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -626,8 +626,8 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>Uri</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Ibgħat muniti f'indirizz Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Ibgħat muniti f'indirizz Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -651,8 +651,8 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>Uri informazzjoni dwar Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Uri %1l-messaġġ ta 'għajnuna biex tikseb lista b'għażliet possibbli tal-linja tal-kmand Bitcoin</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Uri %1l-messaġġ ta 'għajnuna biex tikseb lista b'għażliet possibbli tal-linja tal-kmand Litonpay</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -667,8 +667,8 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>Iffirma &amp;messaġġ...</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Iffirma messaġġi bl-indirizzi Bitcoin tiegħek biex tipprova li inti stess</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Iffirma messaġġi bl-indirizzi Litonpay tiegħek biex tipprova li inti stess</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -693,8 +693,8 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>Aġġornat</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Ivverifika l-messaġġi biex tiżgura li ġew iffirmati b'indirizzi Bitcoin speċifikati</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Ivverifika l-messaġġi biex tiżgura li ġew iffirmati b'indirizzi Litonpay speċifikati</translation>
     </message>
     <message>
         <source>Wallet Data</source>
@@ -1004,8 +1004,8 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <translation>L-indiriżż li ktibt "%1" diġa qiegħed fil-ktieb tal-indirizzi bit-tikketta "%2".</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>L-indirizz li ktibt "%1" mhuwiex indirizz validu tal-Bitcoin.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>L-indirizz li ktibt "%1" mhuwiex indirizz validu tal-Litonpay.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>

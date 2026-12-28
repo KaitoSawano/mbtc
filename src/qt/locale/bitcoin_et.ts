@@ -84,13 +84,13 @@
         <translation>Tõrge aadressi nimekirja salvestamisel %1. Palun proovi uuesti.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+        <source>These are your Litonpay addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-        <translation>Need on sinu Bitcoin aadressid makse vastuvõtuks.Kasuta ‘Loo uus vastuvõttu aadress’ nuppu vastuvõtmise vahekaardis, et luua uus aadress. Allkirjastamine on võimalik ainult 'pärand' tüüpi aadressidega.</translation>
+        <translation>Need on sinu Litonpay aadressid makse vastuvõtuks.Kasuta ‘Loo uus vastuvõttu aadress’ nuppu vastuvõtmise vahekaardis, et luua uus aadress. Allkirjastamine on võimalik ainult 'pärand' tüüpi aadressidega.</translation>
     </message>
     <message>
-        <source>These are your Bitcoin addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-        <translation>Need on sinu Bitcoin aadressid maksete saatmiseks. Ennem müntide saatmist kontrolli alati summat ja makse saaja aadressi.</translation>
+        <source>These are your Litonpay addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+        <translation>Need on sinu Litonpay aadressid maksete saatmiseks. Ennem müntide saatmist kontrolli alati summat ja makse saaja aadressi.</translation>
     </message>
 </context>
 <context>
@@ -260,7 +260,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>%1 klient</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
         <translation type="unfinished"><numerusform /><numerusform /></translation>
     </message>
@@ -453,7 +453,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Välju rakendusest</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
         <translation>Loo maksepäring (genereerib QR koodid ja bitcoini: URId)</translation>
     </message>
     <message>
@@ -467,8 +467,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Taasta rahakoti varukoopiafailist</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Saada münte Bitcoini aadressile</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Saada münte Litonpayi aadressile</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -491,8 +491,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Allkirjuta &amp;sõnum...</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Omandi tõestamiseks allkirjasta sõnumid oma Bitcoini aadressiga</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Omandi tõestamiseks allkirjasta sõnumid oma Litonpayi aadressiga</translation>
     </message>
     <message>
         <source>Synchronizing with network…</source>
@@ -517,8 +517,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Ajakohane</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Kinnita sõnumid kindlustamaks et need allkirjastati määratud Bitcoini aadressiga</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Kinnita sõnumid kindlustamaks et need allkirjastati määratud Litonpayi aadressiga</translation>
     </message>
     <message>
         <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;locked&lt;/b&gt;</source>
@@ -670,8 +670,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Uus saatev aadress</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Sisestatud aadress "%1" ei ole korrektne Bitcoin aadress.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Sisestatud aadress "%1" ei ole korrektne Litonpay aadress.</translation>
     </message>
     </context>
 <context>
@@ -881,8 +881,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Hiljutised transaktsioonid</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Kuvatav info ei pruugi olla ajakohane. Ühenduse loomisel süngitakse sinu rahakott automaatselt Bitcoin võrgustikuga, kuid see toiming on hetkel lõpetamata.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Kuvatav info ei pruugi olla ajakohane. Ühenduse loomisel süngitakse sinu rahakott automaatselt Litonpay võrgustikuga, kuid see toiming on hetkel lõpetamata.</translation>
     </message>
     <message>
         <source>Total:</source>
@@ -911,8 +911,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Bitcoin ei käivitu: vajuta-maksa toiming</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Litonpay ei käivitu: vajuta-maksa toiming</translation>
     </message>
     <message>
         <source>Payment request error</source>
@@ -1357,8 +1357,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Tehingutasu</translation>
     </message>
     <message>
-        <source>Warning: Invalid Bitcoin address</source>
-        <translation>Hoiatus: Ebakorrektne Bitcoin aadress</translation>
+        <source>Warning: Invalid Litonpay address</source>
+        <translation>Hoiatus: Ebakorrektne Litonpay aadress</translation>
     </message>
     <message>
         <source>automatically selected</source>
@@ -1494,12 +1494,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Signatuurid - Allkirjasta / Kinnita Sõnum</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
-        <translation>Bitcoin aadress millega sõnum on allkirjastatud</translation>
+        <source>The Litonpay address the message was signed with</source>
+        <translation>Litonpay aadress millega sõnum on allkirjastatud</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
-        <translation>Bitcoin aadress millega sõnum allkirjastada</translation>
+        <source>The Litonpay address to sign the message with</source>
+        <translation>Litonpay aadress millega sõnum allkirjastada</translation>
     </message>
     <message>
         <source>The entered address is invalid.</source>
@@ -1518,8 +1518,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <translation>Kinnita &amp;Sõnum</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Kinnita sõnum tõestamaks selle allkirjastatust määratud Bitcoini aadressiga.</translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Kinnita sõnum tõestamaks selle allkirjastatust määratud Litonpayi aadressiga.</translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>

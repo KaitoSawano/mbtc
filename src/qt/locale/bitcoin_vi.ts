@@ -223,9 +223,9 @@
         <translation>%1 khách</translation>
     </message>
     <message numerus="yes">
-        <source>%n active connection(s) to Bitcoin network.</source>
+        <source>%n active connection(s) to Litonpay network.</source>
         <extracomment>A substring of the tooltip.</extracomment>
-        <translation><numerusform>%n đang hoạt động kết nối với mạng lưới Bitcoin</numerusform></translation>
+        <translation><numerusform>%n đang hoạt động kết nối với mạng lưới Litonpay</numerusform></translation>
     </message>
     <message>
         <source>&amp;About %1</source>
@@ -364,12 +364,12 @@
         <translation>Khối nhận cuối cùng đã được tạo %1.</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction</source>
-        <translation>Kết nối với mạng Bitcoin thông qua một proxy SOCKS5 riêng cho các dịch vụ Tor hành.</translation>
+        <source>Load Partially Signed Litonpay Transaction</source>
+        <translation>Kết nối với mạng Litonpay thông qua một proxy SOCKS5 riêng cho các dịch vụ Tor hành.</translation>
     </message>
     <message>
-        <source>Load Partially Signed Bitcoin Transaction from clipboard</source>
-        <translation>Tải một phần giao dịch Bitcoin đã ký từ khay nhớ tạm</translation>
+        <source>Load Partially Signed Litonpay Transaction from clipboard</source>
+        <translation>Tải một phần giao dịch Litonpay đã ký từ khay nhớ tạm</translation>
     </message>
     <message>
         <source>Load Wallet Backup</source>
@@ -406,8 +406,8 @@
         <translation>Mớ ví</translation>
     </message>
     <message>
-        <source>Open a bitcoin: URI</source>
-        <translation>Mở một bitcoin: URI</translation>
+        <source>Open a litonpay: URI</source>
+        <translation>Mở một litonpay: URI</translation>
     </message>
     <message>
         <source>Open a wallet</source>
@@ -438,8 +438,8 @@
         <translation>Đóng ứng dụng</translation>
     </message>
     <message>
-        <source>Request payments (generates QR codes and bitcoin: URIs)</source>
-        <translation>Yêu cầu thanh toán (tạo QR code và bitcoin: URIs)</translation>
+        <source>Request payments (generates QR codes and litonpay: URIs)</source>
+        <translation>Yêu cầu thanh toán (tạo QR code và litonpay: URIs)</translation>
     </message>
     <message>
         <source>Restore Wallet</source>
@@ -460,8 +460,8 @@
         <translation>Khôi phục và di chuyển tập tin ví…</translation>
     </message>
     <message>
-        <source>Send coins to a Bitcoin address</source>
-        <translation>Gửi coin đến một địa chỉ Bitcoin</translation>
+        <source>Send coins to a Litonpay address</source>
+        <translation>Gửi coin đến một địa chỉ Litonpay</translation>
     </message>
     <message>
         <source>Sent transaction</source>
@@ -480,8 +480,8 @@
         <translation>Hiện thông tin về Qt</translation>
     </message>
     <message>
-        <source>Show the %1 help message to get a list with possible Bitcoin command-line options</source>
-        <translation>Hiển thị %1 tin nhắn hỗ trợ để nhận được danh sách Bitcoin command-line khả dụng</translation>
+        <source>Show the %1 help message to get a list with possible Litonpay command-line options</source>
+        <translation>Hiển thị %1 tin nhắn hỗ trợ để nhận được danh sách Litonpay command-line khả dụng</translation>
     </message>
     <message>
         <source>Show the list of used receiving addresses and labels</source>
@@ -492,8 +492,8 @@
         <translation>Hiển thị danh sách các địa chỉ và nhãn đã dùng để gửi</translation>
     </message>
     <message>
-        <source>Sign messages with your Bitcoin addresses to prove you own them</source>
-        <translation>Đăng ký lời nhắn với địa chỉ Bitcoin của bạn để chứng minh quyền sở hữu chúng</translation>
+        <source>Sign messages with your Litonpay addresses to prove you own them</source>
+        <translation>Đăng ký lời nhắn với địa chỉ Litonpay của bạn để chứng minh quyền sở hữu chúng</translation>
     </message>
     <message>
         <source>Tabs toolbar</source>
@@ -518,8 +518,8 @@
         <translation>Đã cập nhật</translation>
     </message>
     <message>
-        <source>Verify messages to ensure they were signed with specified Bitcoin addresses</source>
-        <translation>Xác minh lời nhắn để chắc chắn đã được đăng ký với địa chỉ Bitcoin xác định</translation>
+        <source>Verify messages to ensure they were signed with specified Litonpay addresses</source>
+        <translation>Xác minh lời nhắn để chắc chắn đã được đăng ký với địa chỉ Litonpay xác định</translation>
     </message>
     <message>
         <source>Wallet Name</source>
@@ -767,8 +767,8 @@
         <translation>Địa chỉ  nhập "%1" đã có trong sổ địa chỉ với nhãn "%2".</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid Bitcoin address.</source>
-        <translation>Address đã nhập "%1" không valid Bitcoin address.</translation>
+        <source>The entered address "%1" is not a valid Litonpay address.</source>
+        <translation>Address đã nhập "%1" không valid Litonpay address.</translation>
     </message>
     <message>
         <source>The label associated with this address list entry</source>
@@ -808,8 +808,8 @@
 <context>
     <name>Intro</name>
     <message>
-        <source>%1 will download and store a copy of the Bitcoin block chain.</source>
-        <translation>%1 sẽ download và lưu trữ một bản copy của Bitcoin block chain.</translation>
+        <source>%1 will download and store a copy of the Litonpay block chain.</source>
+        <translation>%1 sẽ download và lưu trữ một bản copy của Litonpay block chain.</translation>
     </message>
     <message numerus="yes">
         <source>%n GB of space available</source>
@@ -1019,12 +1019,12 @@
         <translation>Confirm tùy chọn reset</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a SOCKS5 proxy.</source>
-        <translation>Kết nối đến Bitcoin network qua một SOCKS5 proxy.</translation>
+        <source>Connect to the Litonpay network through a SOCKS5 proxy.</source>
+        <translation>Kết nối đến Litonpay network qua một SOCKS5 proxy.</translation>
     </message>
     <message>
-        <source>Connect to the Bitcoin network through a separate SOCKS5 proxy for Tor onion services.</source>
-        <translation>Kết nối với mạng Bitcoin thông qua proxy SOCKS5 riêng cho các dịch vụ Tor</translation>
+        <source>Connect to the Litonpay network through a separate SOCKS5 proxy for Tor onion services.</source>
+        <translation>Kết nối với mạng Litonpay thông qua proxy SOCKS5 riêng cho các dịch vụ Tor</translation>
     </message>
     <message>
         <source>Error</source>
@@ -1135,8 +1135,8 @@
         <translation>Giao dịch gần đây</translation>
     </message>
     <message>
-        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Bitcoin network after a connection is established, but this process has not completed yet.</source>
-        <translation>Thông tin được hiển thị có thể đã lỗi thời. Cái wallet tự động đồng bộ với Bitcoin network sau một connection được thiết lập, nhưng quá trình này vẫn chưa completed yet.</translation>
+        <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Litonpay network after a connection is established, but this process has not completed yet.</source>
+        <translation>Thông tin được hiển thị có thể đã lỗi thời. Cái wallet tự động đồng bộ với Litonpay network sau một connection được thiết lập, nhưng quá trình này vẫn chưa completed yet.</translation>
     </message>
     <message>
         <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
@@ -1257,20 +1257,20 @@
 <context>
     <name>PaymentServer</name>
     <message>
-        <source>'bitcoin://' is not a valid URI. Use 'bitcoin:' instead.</source>
-        <translation>'bitcoin://' không khả dụng URI. Dùng thay vì 'bitcoin:' .</translation>
+        <source>'litonpay://' is not a valid URI. Use 'litonpay:' instead.</source>
+        <translation>'litonpay://' không khả dụng URI. Dùng thay vì 'litonpay:' .</translation>
     </message>
     <message>
-        <source>Cannot start bitcoin: click-to-pay handler</source>
-        <translation>Không thể khởi tạo bitcoin: click-to-pay handler</translation>
+        <source>Cannot start litonpay: click-to-pay handler</source>
+        <translation>Không thể khởi tạo litonpay: click-to-pay handler</translation>
     </message>
     <message>
         <source>Payment request file handling</source>
         <translation>Payment request file đang xử lý</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid Bitcoin address or malformed URI parameters.</source>
-        <translation>URI không thể phân tích cú pháp! Đây có thể gây nên bởi invalid Bitcoin address hoặc URI không đúng định dạng tham số.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid Litonpay address or malformed URI parameters.</source>
+        <translation>URI không thể phân tích cú pháp! Đây có thể gây nên bởi invalid Litonpay address hoặc URI không đúng định dạng tham số.</translation>
     </message>
     </context>
 <context>
@@ -1343,8 +1343,8 @@
         <translation>Số lượng</translation>
     </message>
     <message>
-        <source>Enter a Bitcoin address (e.g. %1)</source>
-        <translation>Nhập một Bitcoin address (e.g. %1)</translation>
+        <source>Enter a Litonpay address (e.g. %1)</source>
+        <translation>Nhập một Litonpay address (e.g. %1)</translation>
     </message>
     </context>
 <context>
@@ -1576,8 +1576,8 @@
         <translation>Một thông báo tùy chọn được đính kèm với yêu cầu thanh toán và có thể được hiển thị cho người gửi.</translation>
     </message>
     <message>
-        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Bitcoin network.</source>
-        <translation>Một optional lời nhắn để đính kèm đến payment request, cái mà sẽ được hiển thị khi mà request đang mở. Lưu ý: Tin nhắn này sẽ không được gửi với payment over the Bitcoin network.</translation>
+        <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Litonpay network.</source>
+        <translation>Một optional lời nhắn để đính kèm đến payment request, cái mà sẽ được hiển thị khi mà request đang mở. Lưu ý: Tin nhắn này sẽ không được gửi với payment over the Litonpay network.</translation>
     </message>
     <message>
         <source>Clear</source>
@@ -1789,8 +1789,8 @@
         <translation>Cr&amp;eate không được ký</translation>
     </message>
     <message>
-        <source>Creates a Partially Signed Bitcoin Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-        <translation>Tạo Giao dịch Bitcoin được ký một phần (PSBT) để sử dụng với các dạng như: ví ngoại tuyến %1 hoặc ví phần cứng tương thích PSBT.</translation>
+        <source>Creates a Partially Signed Litonpay Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+        <translation>Tạo Giao dịch Litonpay được ký một phần (PSBT) để sử dụng với các dạng như: ví ngoại tuyến %1 hoặc ví phần cứng tương thích PSBT.</translation>
     </message>
     <message>
         <source>Duplicate address found: addresses should only be used once each.</source>
@@ -1906,8 +1906,8 @@
 <context>
     <name>SendCoinsEntry</name>
     <message>
-        <source>A message that was attached to the bitcoin: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Bitcoin network.</source>
-        <translation>Một tin nhắn được đính kèm với số bitcoin: URI mà sẽ được lưu giữ với transaction dành cho tài liệu tham khảo. Lưu ý: Tin nhắn này sẽ không được gửi thông qua Bitcoin network.</translation>
+        <source>A message that was attached to the litonpay: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Litonpay network.</source>
+        <translation>Một tin nhắn được đính kèm với số litonpay: URI mà sẽ được lưu giữ với transaction dành cho tài liệu tham khảo. Lưu ý: Tin nhắn này sẽ không được gửi thông qua Litonpay network.</translation>
     </message>
     <message>
         <source>Choose previously used address</source>
@@ -1934,8 +1934,8 @@
         <translation>S&amp;ubtract fee từ amount</translation>
     </message>
     <message>
-        <source>The Bitcoin address to send the payment to</source>
-        <translation>The Bitcoin address để gửi the payment đến</translation>
+        <source>The Litonpay address to send the payment to</source>
+        <translation>The Litonpay address để gửi the payment đến</translation>
     </message>
     <message>
         <source>The amount to send in the selected unit</source>
@@ -2016,12 +2016,12 @@
         <translation>Chữ ký - Sign / Verify a Message</translation>
     </message>
     <message>
-        <source>The Bitcoin address the message was signed with</source>
-        <translation>The Bitcoin address tin nhắn đã ký với</translation>
+        <source>The Litonpay address the message was signed with</source>
+        <translation>The Litonpay address tin nhắn đã ký với</translation>
     </message>
     <message>
-        <source>The Bitcoin address to sign the message with</source>
-        <translation>The Bitcoin address để ký với tin nhắn</translation>
+        <source>The Litonpay address to sign the message with</source>
+        <translation>The Litonpay address để ký với tin nhắn</translation>
     </message>
     <message>
         <source>The entered address is invalid.</source>
@@ -2036,8 +2036,8 @@
         <translation>Tin nhắn đã được ký để xác nhận</translation>
     </message>
     <message>
-        <source>Verify the message to ensure it was signed with the specified Bitcoin address</source>
-        <translation>Verify tin nhắn để chắc rằng nó đã được ký với xác định Bitcoin address</translation>
+        <source>Verify the message to ensure it was signed with the specified Litonpay address</source>
+        <translation>Verify tin nhắn để chắc rằng nó đã được ký với xác định Litonpay address</translation>
     </message>
     <message>
         <source>Wallet unlock was cancelled.</source>
