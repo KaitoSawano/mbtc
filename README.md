@@ -1,6 +1,8 @@
 Litonpay integration/staging tree
 =====================================
 
+Litonpay founder: Aldianokto
+
 What is Litonpay Core?
 ---------------------
 
