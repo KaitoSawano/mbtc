@@ -384,12 +384,12 @@ public:
         genesis = CreateGenesisBlock(testnet4_genesis_msg,
                 testnet4_genesis_script,
                 1798201500,
-                3007544317,
-                0x1d00ffff,
+                518678,
+                0x1e0ffff0,
                 1,
                 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"00000000232eccb5aa429594b0bdca8e8fb8d7256f5827e4764b9385a5179e64"});
+        assert(consensus.hashGenesisBlock == uint256{"000005c1b42a408c01bf2505ef2e012877d80be91a162e88fc3cb8812b3393e9"});
         assert(genesis.hashMerkleRoot == uint256{"1811fe0023d156ac5e8b8e1d96f04bbac8a8af894b091b46d6ff345f24113785"});
 
         vFixedSeeds.clear();
