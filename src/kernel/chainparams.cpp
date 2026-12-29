@@ -69,7 +69,7 @@ static CBlock CreateGenesisBlock(const char* pszTimestamp, const CScript& genesi
  */
 static CBlock CreateGenesisBlock(uint32_t nTime, uint32_t nNonce, uint32_t nBits, int32_t nVersion, const CAmount& genesisReward)
 {
-    const char* pszTimestamp = "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks";
+    const char* pszTimestamp = "ID Today 25/Dec/2026 Aldianokto, Chaos in the Treasury, Order in the Code";
     const CScript genesisOutputScript = CScript() << "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f"_hex << OP_CHECKSIG;
     return CreateGenesisBlock(pszTimestamp, genesisOutputScript, nTime, nNonce, nBits, nVersion, genesisReward);
 }
@@ -156,10 +156,10 @@ public:
         m_assumed_blockchain_size = 897;
         m_assumed_chain_state_size = 14;
 
-        genesis = CreateGenesisBlock(1231006505, 3344368, 0x1e0ffff0, 1, 50 * COIN);
+        genesis = CreateGenesisBlock(1798156800, 537444, 0x1e0ffff0, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"0000021b5e0b10d4d7a9566d195c65c093a95dd0653f3ba81f0084d010a8f46a"});
-        assert(genesis.hashMerkleRoot == uint256{"4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b"});
+        assert(consensus.hashGenesisBlock == uint256{"000008bd28d7f25fb8db08781da59cfd9e9ec6b2b84c0b9548ede329f0ef5964"});
+        assert(genesis.hashMerkleRoot == uint256{"2a686186bc43a29aa4e8002cc62110b24a6cb75e3c0256c6e32af25989a93696"});
 
         // Note that of those which support the service bits prefix, most only support a subset of
         // possible options.
@@ -275,10 +275,10 @@ public:
         m_assumed_blockchain_size = 245;
         m_assumed_chain_state_size = 19;
 
-        genesis = CreateGenesisBlock(1296688602, 1084101, 0x1e0ffff0, 1, 50 * COIN);
+        genesis = CreateGenesisBlock(1798156801, 669225, 0x1e0ffff0, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"000005184d1da667acfcade12a0d2b7a5e6738d9ade904ebc583c36aa7b5f7ee"});
-        assert(genesis.hashMerkleRoot == uint256{"4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b"});
+        assert(consensus.hashGenesisBlock == uint256{"00000e6e1b0ee7848f6420659fa012e87546dce7a4171e6efa3bd1b334dab2ff"});
+        assert(genesis.hashMerkleRoot == uint256{"2a686186bc43a29aa4e8002cc62110b24a6cb75e3c0256c6e32af25989a93696"});
 
         vFixedSeeds.clear();
         vSeeds.clear();
@@ -525,10 +525,10 @@ public:
         nDefaultPort = 32555;
         nPruneAfterHeight = 1000;
 
-        genesis = CreateGenesisBlock(1598918400, 52613770, 0x1e0377ae, 1, 50 * COIN);
+        genesis = CreateGenesisBlock(1598918400, 5488432, 0x1e0377ae, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"00000008819873e925422c1ff0f99f7cc9bbb232af63a077a480a3633bee1ef6"});
-        assert(genesis.hashMerkleRoot == uint256{"4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b"});
+        assert(consensus.hashGenesisBlock == uint256{"000003572bd471156f35745ecb3d58b64a0f58ae39f4271b871404dee15c8647"});
+        assert(genesis.hashMerkleRoot == uint256{"2a686186bc43a29aa4e8002cc62110b24a6cb75e3c0256c6e32af25989a93696"});
 
         m_assumeutxo_data = {
             {
@@ -618,10 +618,10 @@ public:
 
         ApplyDeploymentOptions(opts.dep_opts);
 
-        genesis = CreateGenesisBlock(1296688602, 2, 0x207fffff, 1, 50 * COIN);
+        genesis = CreateGenesisBlock(1296688602, 0, 0x207fffff, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"0f9188f13cb7b2c71f2a335e3a4fc328bf5beb436012afca590b1a11466e2206"});
-        assert(genesis.hashMerkleRoot == uint256{"4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b"});
+        assert(consensus.hashGenesisBlock == uint256{"700d8be67800e1f97f2cf365a5715653f936a658b8df8758d7159b89733b15d7"});
+        assert(genesis.hashMerkleRoot == uint256{"2a686186bc43a29aa4e8002cc62110b24a6cb75e3c0256c6e32af25989a93696"});
 
         vFixedSeeds.clear(); //!< Regtest mode doesn't have any fixed seeds.
         vSeeds.clear();
