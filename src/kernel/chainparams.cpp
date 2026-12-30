@@ -70,7 +70,7 @@ static CBlock CreateGenesisBlock(const char* pszTimestamp, const CScript& genesi
 static CBlock CreateGenesisBlock(uint32_t nTime, uint32_t nNonce, uint32_t nBits, int32_t nVersion, const CAmount& genesisReward)
 {
     const char* pszTimestamp = "ID Today 25/Dec/2026 Aldianokto, Chaos in the Treasury, Order in the Code";
-    const CScript genesisOutputScript = CScript() << "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f"_hex << OP_CHECKSIG;
+    const CScript genesisOutputScript = CScript() << "04212a1acc24d0d9b3814f3624dd6fc74d2e60b91a92c6f2060acbebe05d927e21c868202e17c097542a35bc5ebb2198d84e4a312d5133aef55e069ae18ad38d18"_hex << OP_CHECKSIG;
     return CreateGenesisBlock(pszTimestamp, genesisOutputScript, nTime, nNonce, nBits, nVersion, genesisReward);
 }
 
@@ -156,10 +156,10 @@ public:
         m_assumed_blockchain_size = 897;
         m_assumed_chain_state_size = 14;
 
-        genesis = CreateGenesisBlock(1798192800, 1496541, 0x1e0ffff0, 1, 50 * COIN);
+        genesis = CreateGenesisBlock(1798192800, 400160, 0x1e0ffff0, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"00000a434cd0b50a15637e7c5d538c60a5569c21474d0c86a8a007b60b9d1962"});
-        assert(genesis.hashMerkleRoot == uint256{"2a686186bc43a29aa4e8002cc62110b24a6cb75e3c0256c6e32af25989a93696"});
+        assert(consensus.hashGenesisBlock == uint256{"00000f6d0dfca196d8cdcd6a4297dfb84ae477a06f78aa1a7ca4c2db9dd55a9b"});
+        assert(genesis.hashMerkleRoot == uint256{"3a90d39f1125085d63a3c3928135e0d204fde76159f3b619e6ff03dd1339eec2"});
 
         // Note that of those which support the service bits prefix, most only support a subset of
         // possible options.
@@ -275,10 +275,10 @@ public:
         m_assumed_blockchain_size = 245;
         m_assumed_chain_state_size = 19;
 
-        genesis = CreateGenesisBlock(1798196400, 744102, 0x1e0ffff0, 1, 50 * COIN);
+        genesis = CreateGenesisBlock(1798196400, 53216, 0x1e0ffff0, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"000004064648124c60f9c67d968b977d94e866d2daf01334171b6e9e5aae9cc5"});
-        assert(genesis.hashMerkleRoot == uint256{"2a686186bc43a29aa4e8002cc62110b24a6cb75e3c0256c6e32af25989a93696"});
+        assert(consensus.hashGenesisBlock == uint256{"000004568ed7318d5e52bce66ee997076cc9d46a76120092feef9399c8ddf838"});
+        assert(genesis.hashMerkleRoot == uint256{"3a90d39f1125085d63a3c3928135e0d204fde76159f3b619e6ff03dd1339eec2"});
 
         vFixedSeeds.clear();
         vSeeds.clear();
@@ -493,7 +493,7 @@ public:
         m_chain_type = ChainType::SIGNET;
         consensus.signet_blocks = true;
         consensus.signet_challenge.assign(bin.begin(), bin.end());
-        consensus.nSubsidyHalvingInterval = 210000;
+        consensus.nSubsidyHalvingInterval = 2850000;
         consensus.BIP34Height = 1;
         consensus.BIP34Hash = uint256{};
         consensus.BIP65Height = 1;
@@ -525,10 +525,10 @@ public:
         nDefaultPort = 32555;
         nPruneAfterHeight = 1000;
 
-        genesis = CreateGenesisBlock(1798201535, 8411901, 0x1e0377ae, 1, 50 * COIN);
+        genesis = CreateGenesisBlock(1798201535, 1407818, 0x1e0377ae, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"000002d3860b3fc473b062fae19af9786e0f8ddd0da2a1f032618d0761a37c85"});
-        assert(genesis.hashMerkleRoot == uint256{"2a686186bc43a29aa4e8002cc62110b24a6cb75e3c0256c6e32af25989a93696"});
+        assert(consensus.hashGenesisBlock == uint256{"000001175060ba806cbd42b26768e64ce545ee0af66888e9cd50cbcd653f9d2f"});
+        assert(genesis.hashMerkleRoot == uint256{"3a90d39f1125085d63a3c3928135e0d204fde76159f3b619e6ff03dd1339eec2"});
 
         m_assumeutxo_data = {
             {
@@ -618,10 +618,10 @@ public:
 
         ApplyDeploymentOptions(opts.dep_opts);
 
-        genesis = CreateGenesisBlock(1798201540, 0, 0x207fffff, 1, 50 * COIN);
+        genesis = CreateGenesisBlock(1798201540, 1, 0x207fffff, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetHash();
-        assert(consensus.hashGenesisBlock == uint256{"098e6363a11ed4fb7a0d542f4dce97113ca253de4acdfaaaefe1d88eb36af1df"});
-        assert(genesis.hashMerkleRoot == uint256{"2a686186bc43a29aa4e8002cc62110b24a6cb75e3c0256c6e32af25989a93696"});
+        assert(consensus.hashGenesisBlock == uint256{"48d2d041ed3a56e5072c10d91240108c0f4796a8156c8cc0e24c993ed6dfff6b"});
+        assert(genesis.hashMerkleRoot == uint256{"3a90d39f1125085d63a3c3928135e0d204fde76159f3b619e6ff03dd1339eec2"});
 
         vFixedSeeds.clear(); //!< Regtest mode doesn't have any fixed seeds.
         vSeeds.clear();
